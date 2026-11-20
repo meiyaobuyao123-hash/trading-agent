@@ -1,11 +1,9 @@
 # 安装依赖
 node_modules/
 
-# DeepSeek 本地凭据、会话、缓存和工作区
-deepseek-agent/.dsh/
-deepseek-agent/.runtime/
-deepseek-agent/.npm-cache/
-deepseek-agent/workspace/
+# 独立产品仓库：本地位置不变，大仓库不跟踪其内容
+deepseek-agent/
+claude-client/
 
 # 环境配置、解释器缓存及本地运行文件
 .env
@@ -15,10 +13,6 @@ __pycache__/
 *.log
 .DS_Store
 
-# Mac 客户端构建、下载与本地缓存
-deepseek-agent/desktop/.build/
-deepseek-agent/desktop/target/
-deepseek-agent/desktop/dist/
-deepseek-agent/desktop/src-tauri/gen/
+# 构建产物
 *.app/
 *.dmg

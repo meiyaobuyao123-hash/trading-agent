@@ -2,6 +2,13 @@
 
 更新日期：2026-11-20。
 
+## 仓库拆分进度
+
+- 已从 `deepseek-agent/` 提取完整提交历史并推送到私有仓库 `trading-agent-deepseek`，本地文件位置不变。
+- 大仓库停止跟踪 DeepSeek 产品文件，删除旧 `claude-agent/` 文档占位目录。
+- 进行中：为 DeepSeek 建立本地独立 Git 元数据、迁移产品文档；随后开发独立的 `claude-client/`。
+- 两个产品如何复用交易核心库尚未决定；本次不开发交易功能。
+
 ## 已完成
 
 - DeepSeek Harness 本地部署（既有部署，官方包 `@deepseek-ai/dsh@0.2.2-rc.1`）。
