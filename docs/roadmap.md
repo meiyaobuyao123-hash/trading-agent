@@ -8,6 +8,7 @@
 - 将 DeepSeek 目录完整备份，清单含隐藏项、不展开 node_modules，共 47171 条；核验无差异。
 - 用 git subtree split 保留 DeepSeek 两次原有提交历史，建立私有 trading-agent-deepseek；本地文件位置不变，原代码/功能配置不变，只增加文档和独立忽略规则。
 - DeepSeek 本轮 start/status/stop、端口释放及桌面构建路径核验通过；没有缺失外部依赖警告，仅由既有 Harness 进程读取获准的外部依赖。
+- 最终 DeepSeek 清单有两项运行时日志/临时目录被程序自动轮换，备份保留旧条目；没有手工删除或恢复，产品源码与功能配置未变，详见该产品 README。
 - 新建私有 trading-agent-claude，先写中文方案，再实现 Electron/TypeScript 基础代码；类型、五项离线测试、App/DMG 构建通过。
 - 整体仓库改为纯方案文档，忽略两个产品目录，删除旧 Claude 占位；DeepSeek 专属架构、路线图和决定已迁移到其独立仓库。
 
