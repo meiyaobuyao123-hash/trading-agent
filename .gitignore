@@ -14,3 +14,11 @@ __pycache__/
 .venv/
 *.log
 .DS_Store
+
+# Mac 客户端构建、下载与本地缓存
+deepseek-agent/desktop/.build/
+deepseek-agent/desktop/target/
+deepseek-agent/desktop/dist/
+deepseek-agent/desktop/src-tauri/gen/
+*.app/
+*.dmg
