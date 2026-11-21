@@ -20,9 +20,9 @@ DeepSeek 产品包含既有本机 Harness 部署及独立原版 Web 客户端。
 
 行情 → Agent 分析决策 → Agent 外部风控检查 → 模拟盘执行 → 日志/回测。
 
-数据、执行、风控、回测和日志应为框架无关普通库，避免重复实现。共享仓库现已确定为private trading-core，拟采用pnpm workspace（TypeScript core＋React ui），通过固定Git提交供两个产品引用；方案已确认，本地 shared/ 不是跨产品运行依赖。Agent 的提示词、工具、编排和记忆不要求统一。
+数据、执行、风控、回测和日志应为框架无关普通库，避免重复实现。共享仓库现已确定为private trading-core，采用pnpm workspace（TypeScript core＋React ui），通过固定Git提交供两个产品引用；方案已确认，本地 shared/ 不是跨产品运行依赖。Agent 的提示词、工具、编排和记忆不要求统一。
 
-任何真实资金接入必须先人工确认。能下单的 MCP 或 Skill 不能作为绕过风控的执行入口。本阶段仅写方案、不发模型请求。M1拟接只读资产，M2仅规划用户确认与硬风控执行；具体方案见trading-core，检查点1已确认，先更新方案再开发。
+任何真实资金接入必须先人工确认。能下单的 MCP 或 Skill 不能作为绕过风控的执行入口。M1已实现只读连接与资产，不发模型请求。M1仅接只读资产，M2仅规划用户确认与硬风控执行；具体方案见trading-core，检查点1已确认，先更新方案再开发。
 
 ## Mac只读连接规划
 

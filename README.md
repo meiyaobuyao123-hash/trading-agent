@@ -11,7 +11,7 @@
 | https://github.com/meiyaobuyao123-hash/trading-agent | 整体方案文档 | 当前大文件夹根目录 |
 | https://github.com/meiyaobuyao123-hash/trading-agent-deepseek | DeepSeek Harness Mac 客户端及原本机部署 | `deepseek-agent/`，位置不变 |
 | https://github.com/meiyaobuyao123-hash/trading-agent-claude | Electron + Claude Agent SDK Mac 客户端 | `claude-client/` |
-| https://github.com/meiyaobuyao123-hash/trading-core | 两端共享的只读连接、资产与界面方案，当前仅文档 | `trading-core/` |
+| https://github.com/meiyaobuyao123-hash/trading-core | 两端共享的只读连接、权限、资产、React界面及原生凭据服务 | `trading-core/` |
 
 本地产品和共享仓库目录各自有独立 `.git`，根目录 `.gitignore` 忽略这些目录；不要在大仓库提交它们的文件，也不要把本地目录作为 Git 子模块添加。克隆本方案仓库不会自动下载其他三个仓库。
 
@@ -21,14 +21,14 @@
 
 ## 当前状态
 
-- DeepSeek：独立仓库保留原目录两次提交历史；部署和桌面客户端已存在，本轮旧部署启动/正常停止及构建路径检查通过，代码/功能配置未修改。
-- Claude：第一版客户端、八项离线回归及 App/DMG 构建完成；原生程序解包已修复，全新安装、无宿主依赖、真实窗口、无 Key 引导、设置保留、单实例和正常退出验收通过。真实 API Key 与模型对话由使用者自行测试。
-- 两边均未接交易数据接口、未开发交易功能。新建 trading-core 保存共享方案，规划 TypeScript 核心与 React 界面；**检查点1已确认，先提交方案修订，再开发只读M1**。
+M1已实现：两个Mac客户端有统一的Agent/交易所/资产/设置导航、三所只读连接、原生安全输入和钥匙串、环境隔离及USDT估算。支持币安现货/U本位、OKX交易账户、Hyperliquid永续地址观察。DeepSeek保留原版Harness子视图，Claude保留现有对话和工具审批；旧部署未改。
 
-## 新一轮范围与检查点
+核心32项测试、21项无Key公开接口契约和两种Agent系统钥匙串拒绝检查已通过；最终构建、界面回归、截图、覆盖率和人工清单见 [M1测试报告](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/test-report-m1.md)。真实测试网凭据和真实模型会话由使用者操作，助手未读取真实秘密或发送模型请求。
 
-只做 Mac 客户端；交易所由用户手动创建并粘贴 API Key，不做独立网页、手机 App、OAuth 或云端托管。里程碑1拟做导航、币安/OKX/Hyperliquid只读连接与资产；里程碑2仅写手动交易、Agent提案→用户确认→硬风控→执行的方案，本次不实现交易。
+## 范围与安全
 
-交易所凭据只存各产品的 macOS 钥匙串，不传给 Agent/模型、不进文件/日志/Git；提现权限一律拒绝。共享代码不自动共享凭据或数据。Hyperliquid公开地址观察、币安测试网权限缺口、Tauri多Webview与首版覆盖范围均在方案列为待确认项。具体测试计划已写，尚未执行功能验收。
+只做Mac客户端，不做独立网页、手机App、OAuth或云端Key托管。M1没有下单、撤单、划转、提现调用；M2仅设计Agent提案→人工确认→外部硬风控→执行。
 
-默认仅模拟盘，接入真实资金须人工确认；任何实际下单必须通过 Agent 之外的风控和执行层。
+币安测试网允许保存并明确提示权限无法校验；实盘无法取得完整权限证据就拒绝。环境不可原地切换。HL只填主地址观察，不收私钥。两个产品的凭据分别只存各自bundle id的钥匙串项，不给Agent、模型、日志或连接文件；共享代码不共享秘密或账户。
+
+默认只用测试网/模拟盘。未来真实资金能力必须人工确认；风险限制在Agent之外执行。
