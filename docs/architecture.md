@@ -6,7 +6,8 @@
 本地大文件夹（trading-agent：整体文档）
 ├── README.md / AGENTS.md
 ├── docs/                        # 整体架构、路线图、决定
-├── shared/README.md             # 核心复用讨论，无实现
+├── shared/README.md             # 共享方案入口，无实现
+├── trading-core/                # 独立 Git，共享层方案，当前仅文档
 ├── deepseek-agent/              # 独立 Git，整体仓库忽略
 │   └── desktop/                 # Tauri 2 + 官方 Node + Harness 原版 Web
 └── claude-client/               # 独立 Git，整体仓库忽略
@@ -19,9 +20,13 @@ DeepSeek 产品包含既有本机 Harness 部署及独立原版 Web 客户端。
 
 行情 → Agent 分析决策 → Agent 外部风控检查 → 模拟盘执行 → 日志/回测。
 
-数据、执行、风控、回测和日志应为框架无关普通库，避免重复实现。但共享的打包方式、独立仓库、服务接口或其他复用方案尚未决定；本地 shared/ 不是已实现的跨产品依赖。Agent 的提示词、工具、编排和记忆不要求统一。
+数据、执行、风控、回测和日志应为框架无关普通库，避免重复实现。共享仓库现已确定为private trading-core，拟采用pnpm workspace（TypeScript core＋React ui），通过固定Git提交供两个产品引用；方案尚待确认，本地 shared/ 不是跨产品运行依赖。Agent 的提示词、工具、编排和记忆不要求统一。
 
-任何真实资金接入必须先人工确认。能下单的 MCP 或 Skill 不能作为绕过风控的执行入口。本次不接行情、不下单、不发模型请求。
+任何真实资金接入必须先人工确认。能下单的 MCP 或 Skill 不能作为绕过风控的执行入口。本阶段仅写方案、不发模型请求。M1拟接只读资产，M2仅规划用户确认与硬风控执行；具体方案见trading-core，检查点1未确认前不开发。
+
+## Mac只读连接规划
+
+本地导航UI → 受信Broker中的共享连接/权限/资产模型 → 固定只读请求白名单 → 三交易所。凭据由各App原生面板进入macOS钥匙串，仅Broker可用；不暴露给Harness网页、Claude工具或模型。共享代码不自动共享凭据或应用数据。只做Mac，不发布网页/手机产品，交易所只手动API凭据，不用OAuth。
 
 
 ## Claude 客户端运行位置规则（2026-11-20）
