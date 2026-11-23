@@ -2,6 +2,15 @@
 
 更新日期：2026-11-23。
 
+## Agent联网与回环隔离（2026-11-23，已实现）
+
+- Claude已开放WebSearch/WebFetch自动使用；双权限入口校验URL，界面保持textContent，提示词明确外部内容不可信。DeepSeek维持官方deepseek-official搜索/http抓取默认，不改Harness包。
+- 两Agent新增系统级IPv4回环和全部IPv6出站拒绝；用户明确批准IPv6限制以封住映射回环。IPv4公网仍可用，IPv6-only网站不可用，非回环IPv4内网仍有残余风险。未改现有文件隔离、审批、宿主/Broker/网页安全机制。
+- 最终验收：两profile共12项网络探针通过；Claude typecheck、15项离线测试、7项真实DOM断言和无Key initialize通过；DeepSeek cargo 6通过/4默认忽略，另跑profile导出和PTY均通过，原M1串行回归1 spec/2测试通过，HTTP就绪/原版设置/新会话草稿/退出进程与端口回收通过。网络探针不是带Key的真实模型工具验收。
+- 默认Harness workspace-write普通Bash不逐条审批；ask用于升级申请，不能以为所有命令都有人工确认。最初localhost规则漏映射地址、泛型ip/ip6组合漏IPv4，均已修正并重测；SBPL任意数字IP/CIDR写法在本机被拒。
+- 真实搜索、读网页和模型会话留用户自行验收；未连接3080/既有本机服务、不读填Key、不请求模型或交易所私有接口、不删用户数据。完整GUI写入审计仍未完成。trading-core及运行依赖SHA不变。
+- 细节、命令、费用/注入/未来交易Key叠加风险见[ADR0009](decisions/0009-agent-web-loopback-isolation.md)与两产品ADR。研究/交易Agent是否分离待用户决定。
+
 ## 当前状态与交接
 
 ### Agent交易Key审核修订：A/B/C均未实施
