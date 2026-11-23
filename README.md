@@ -23,6 +23,8 @@
 
 ## 当前状态
 
+2026-11-23 新增**只读数据源工具层方案，等待确认，尚未开发**：GMGN 与 HyperTracker 通过 trading-core 的框架无关库供两端 Agent 查询，AiCoin 仅预留；数据 Key 仍只在各产品 Keychain/Broker，不使用已另批准的币安交易 Key 环境通路。见共享仓库[业务第12节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md#12-只读数据源工具层2026-11-23待用户确认后开发)、[技术第14节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md#14-只读数据源工具层2026-11-23-设计未实施)和[ADR0007](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0007-readonly-data-tools.md)。不改产品或固定共享SHA。
+
 M1已实现：两个Mac客户端有统一的Agent/交易所/资产/设置导航、三所只读连接、原生安全输入和钥匙串、环境隔离及USDT估算。支持币安现货/U本位、OKX交易账户、Hyperliquid永续地址观察。DeepSeek保留原版Harness子视图，Claude保留现有对话和工具审批；旧部署未改。
 
 核心33项测试、21项无Key公开接口契约和两种Agent系统钥匙串拒绝检查已通过；最终构建、界面回归、截图、覆盖率和人工清单见 [M1测试报告](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/test-report-m1.md)。真实测试网凭据和真实模型会话由使用者操作，助手未读取真实秘密或发送模型请求。

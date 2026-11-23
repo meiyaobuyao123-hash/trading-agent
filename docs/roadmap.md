@@ -4,6 +4,8 @@
 
 ## 当前状态与交接
 
+- 2026-11-23 只读数据源层**方案完成，待用户确认后实施**：trading-core业务第12节/技术第14节和ADR0007列出15个精选Tool，GMGN5与HyperTracker4首启、AiCoin6仅预留；本仓库[ADR0007](decisions/0007-readonly-data-provider-tools.md)记录跨产品方向。Key仍仅各产品Keychain/Broker；与已批准的币安Agent交易Key路径分开。Claude拟用进程内MCP，DeepSeek依据已打包0.2.2-rc.1官方工具API拟用产品Cordis插件，不改Harness包源码。
+- 用户说明两个App共用Key、HT“好像Surge”、GMGN个人100U资格、AiCoin未开通；Surge暂按100请求/分钟、150,000 API tokens/月规划，不声称核实后台。40/40/20分配、无密钥临时目录冷却协调器和GMGN本地月预算建议均待确认。逐家官方路径/限流/错误与用户录制自动去敏规范已记录；本轮没有产品实现、Key访问、认证请求、模型/交易调用或固定依赖SHA变更。交接见[第15节](handoff-for-claude.md#15-最新方案交接只读数据源-tool)。
 - 2026-11-23 用户已明确批准两个产品运行时 Agent 持币安实盘可交易 Key 全自动下单（含官方 CEX Skill），不强制默认测试网/逐笔人工确认；仍禁提现。四仓 AGENTS 已同步，trading-core 新 ADR 0006 和业务/技术章节记录独立交易 Key、具体文件映射、Skill/CLI 固定源码审计及剩余风险；本仓库交接说明同步。原只读连接/Broker 边界不变。**本轮仅文档，未开发/运行交易、读取真实凭据、删除用户数据或升级产品依赖 SHA。**
 - 官方原版 Skill/CLI 存在提现/划转/通用签名 request/profile 文件写 Key 的分支，计划只保留受审现货/U 本位子集；Harness 子命令会清理 KEY/SECRET，需要产品 Cordis 适配。App 内硬限额、完整审计与远端瞬时撤权无法对直持 Key 架构保证；新方案已明确，不用历史 M1 测试冒充自动交易通过。以下旧“默认模拟/逐笔确认/M2仅提案”仅是历史模式，不覆盖新批准路径。
 - 2026-11-23 跨产品安全收紧：DeepSeek 桌面 Harness 子进程改用逐项文件白名单（保留 trading/、钥匙串服务、task port、Apple Events 拒绝；动态 bundle 路径）；Claude 验证脚本 reset 默认拒绝，必须显式确认正式数据删除，并提示先在 App 内断开钥匙串连接。两项分别在产品仓库提交；trading-core 与固定运行 SHA 不变。Rust、合成金丝雀/PTY、M1 串行回归及无确认 reset 拒绝验证通过；真实模型、持久会话、确认删除和完整 GUI 写入审计未测，不能标为完成。DeepSeek 白名单详细用途与失败尝试见其 ADR 0005。

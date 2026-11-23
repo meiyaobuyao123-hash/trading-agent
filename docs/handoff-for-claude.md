@@ -302,3 +302,15 @@ Codex每次回报应包含：改了什么及原因、运行过哪些测试及准
 - 审计记本产品 `agent-trading/audit.jsonl` 的安全交易摘要，禁止 Key/签名/完整请求。**App 限额、CLI 子命令限制、完整审计均不能强制约束已持 Key 的任意脚本**；任何继承环境的命令可读 Key，提示注入可能泄漏/误单，禁提现也可能亏损或强平。必须保留 ADR 中的风险说明，不包装成硬风控。
 
 没有 SAPI 权限证据的测试环境不在新交易 Key 向导中启用；原 M1 测试只读例外保持。SDK/插件/环境转发和派生 CLI 的运行兼容性都未测，下一轮应先用合成凭据与拦截网络验证，真实账户由用户自行操作。本次没有产品代码、依赖 SHA、构建产物或运行数据变更。
+## 15. 最新方案交接：只读数据源 Tool
+
+本节为另一项**只出方案、待用户确认**的任务，不是第14节自动交易的实现，也不撤销其批准。共享仓库[业务第12节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md#12-只读数据源工具层2026-11-23待用户确认后开发)、[技术第14节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md#14-只读数据源工具层2026-11-23-设计未实施)、[ADR0007](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0007-readonly-data-tools.md)为入口。
+
+- `packages/core/src/data/` 拟做普通TypeScript provider/认证/限流/短缓存/错误/归一化，产品只写薄适配器。15个设计工具：GMGN概览/安全/热门/聪明钱/KOL共5个，HT当前分群/历史分群/单币仓位/钱包画像共4个首启，AiCoin费率/OI/强平/多空比/大单/信号共6个仅预留不注册。每项有官方GET路径、输入/输出和模型字节上限。
+- 数据Key经原生安全输入保存每产品 `<bundle>.data-providers`，仅受信Broker查询时取用，不进Agent、MCP进程、宿主/renderer、环境/日志/文件。Agent只拿固定 `data.query` 工具，无getKey/rawRequest/管理能力；GMGN不收任何私钥。**币安`.agent-trading`环境变量例外不能套给数据源。** AiCoin的add/del提醒虽GET仍是写操作，始终不实现；GMGN交易/条件单/发币也不实现。
+- 用户说两App共用Key；HT先称Basic，后说“好像就是surge”，暂按官方Surge100请求/分钟/150,000 API tokens/月设计，不是后台权益核验。GMGN100U仅用户描述的个人资格，不证明tier/月额度；AiCoin未开通且预算0。仍需实际非秘密套餐/账期信息，不要求用户发送Key。
+- 拟40/40/20预算：Surge每App40请求/分钟和60,000 API tokens/月，余量预留；GMGN按权重/秒和burst（非固定请求/分钟）控制，收到429读Reset、两端全部停止，不自动重试。GMGN月上限未知，30,000次是待批准的本地预算建议。跨App拟用TMPDIR内无密钥SQLite协调短期桶/冷却，每产品自己的trading目录保留月计数；协调失败/额度未知暂停，不偷重置或借额。这个设计尚待用户确认，不是新常驻采集服务。
+- Claude已核对SDK0.3.329进程内 `createSdkMcpServer`+`tool`，主进程handler调用Broker，精确九工具权限，不放宽普通Bash/settingSources/skills设置。DeepSeek已读已打包 `dsh-tools`/`dsh-mcp-client` **0.2.2-rc.1**公开类型及示例：官方支持Cordis注册和MCP，首选产品Cordis插件+匿名查询管道，官方profile资源patch挂载，不改包源码/旧`.dsh`/HOME。备选stdio MCP需新增relay进程和回归；集成均未实测。
+- 将来采集层复用同一服务/预算，本次只有consumer/批次/游标接口预留，无采集任务。测试仅合成，或用户本机录制时在内存先删除地址/金额/认证等再生成synthetic结构样本；禁止先落原文再清洗，助手不读原始数据。预算并发、429、截断、schema、秘密隔离和两端集成的测试门槛已写，但本轮未执行功能验收。
+
+本轮只提交trading-core和整体文档，两个产品仓库、共享依赖SHA和构建产物不动。下一步应先取得用户对工具范围、预算/协调方式和GMGN本地月预算的确认，再按文件映射实施；不要把这一轮文档提交或旧M1测试当成新工具已完成。
