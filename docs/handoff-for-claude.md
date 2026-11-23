@@ -290,18 +290,21 @@ Codex每次回报应包含：改了什么及原因、运行过哪些测试及准
 
 ## 14. 最新实施交接：Agent 交易 Key
 
-政策：用户本人 2026-11-23 已明确允许 Claude、DeepSeek 运行时 Agent 持专用币安实盘可交易 Key 全自动下单，包括官方 CEX Skill；不强制默认测试网、不逐笔人工确认，继续禁提现。开发助手/Codex 不读、不填、不打印真实凭据，不代用户交易；不提交秘密和运行数据。原只读连接/Broker 边界不变。四仓 AGENTS 的同名批准章节完全一致。
+政策：2026-11-23用户批准两个运行时Agent持专用币安交易Key全自动下单，无需逐笔确认，仍禁提现。**同日审核修订为当前实施依据**：testnet/demo可保存/启用、临时权限错误只限新增风险、第一版受控CLI限额和A/B/C分期。四仓AGENTS同名章节一致；实盘政策批准不代表A阶段开放prod。
 
-先读共享仓库的 [ADR 0006](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0006-approved-agent-live-trading.md)、[业务方案](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md)、[技术方案](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md)。方案内每项设计注明未来文件，所有实现尚未开发：
+先读trading-core [ADR0006](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0006-approved-agent-live-trading.md)、[业务第11节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md)、[技术第13节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md)。所有新实现/验收尚未执行：
 
-- 原生安全输入→独立 `<bundle>.agent-trading` Keychain；SAPI 明确无提现才保存/启用，无 IP 白名单显著警告，建议有限资金的专用子账户。与只读项、模型项、另一产品/环境分开，不自动升级连接。
-- Claude 在局部 `Agent.run` env 注入三变量，显式本地插件限定 Skill，保留 settingSources=[]、配置隔离和自动记忆关闭；同时调整 Skill 工具、PreToolUse/canUseTool 及 SDK 沙箱网络，不全局关闭审批/隔离。
-- DeepSeek 在 Rust `launch()` 的 Harness `Command.env` 注入，**还需产品 Cordis 子进程适配器**：官方 provider 会过滤 KEY/SECRET，必须经显式 spec.env 恢复三变量；不改 Harness 包源码。用资源 patch 挂载固定 Skill，不读/改旧部署 `.dsh/`，不加整个 HOME 白名单。
-- 唯一拟启用来源 Skill 为 `skills/binance/binance` 的本地受限派生版：Skill SHA `7d1b1f78d525f9e653b96819f91a549302fda1da`，CLI SHA `f7c7e4ee5e36f27e7712cfa28c91b1bc2597ae87`。已核对两模块 143 个 REST 调用，首批保留 66 项；原版有提现/划转/任意签名 request/profile 明文文件和在线安装，未来必须删减并在构建期离线打包，不能原样全开。上游实盘逐笔确认也要在派生说明中显式改成用户启用后的自动模式。
-- 一键停用/发现提现增权：先阻断新启动，停止 Agent 全后代和 PTY，再用不含 Key 的环境重启；提示用户到币安删除 Key、核对订单持仓，不自动撤单或平仓。轮询不是远端瞬时通知，失败/过期要暂停。
-- 审计记本产品 `agent-trading/audit.jsonl` 的安全交易摘要，禁止 Key/签名/完整请求。**App 限额、CLI 子命令限制、完整审计均不能强制约束已持 Key 的任意脚本**；任何继承环境的命令可读 Key，提示注入可能泄漏/误单，禁提现也可能亏损或强平。必须保留 ADR 中的风险说明，不包装成硬风控。
+- 原生安全输入→独立`<bundle>.agent-trading`，局部env三变量。prod首次保存/启用必须SAPI明确无提现、所需权限通过；testnet/demo固定非实盘host、只读鉴权与“测试网无法校验权限（无真实资金）”提示，权限为unknown而非伪造false，不向prod发送测试Key。环境不可原地切换。
+- 一级复核429/超时/断网/证据过期：显示“权限暂时无法确认，已暂停开新仓”，保留Agent/env，CLI禁开/加仓和增风险修改，允许纯撤单/已证明减仓。证据恢复不重放旧单、不清次数。已有开仓挂单可能继续成交；网络/交易所限流仍可能阻止撤单/减仓，不显示假成功。
+- 二级仅可信提现true/Key失效/认证失败自动触发完整停用；用户主动停用/退出同样回收全后代/PTY、无Key重启，用户修复并明确启用才恢复。模糊HTTP/WAF不是Key失效证据，不自动撤远端订单或平仓；提示用户去交易所核对/撤销Key。
+- 建议默认值待用户确认：单笔新增风险100 USDT、U本位3倍、每日新增风险20次（UTC日，单产品/账户/环境，spot/usds合计）；设置可改、受控CLI超限拒绝、计数持久化。可证明减仓/纯撤单免开仓限额，仍审计，口径同样待确认。持Key自编请求可绕过，不能宣称硬风控或完整审计。
+- Claude仍由局部Agent.run env注入、显式打包本地插件限定Skill，保留settingSources=[]/配置隔离/记忆关闭；PreToolUse/canUseTool须匹配两级状态，不能把临时降级实现成所有CLI都拒绝。DeepSeek需产品Cordis provider恢复官方清理后的spec.env，资源patch挂载固定Skill，保留文件白名单，不改Harness包源码/旧`.dsh`/HOME。
+- 上游审查基线不变：Skill SHA `7d1b1f78d525f9e653b96819f91a549302fda1da`，CLI SHA `f7c7e4ee5e36f27e7712cfa28c91b1bc2597ae87`；历史核对143条REST、拟保留66条。原版仍有提现/划转/任意签名request/profile文件/在线安装，须受限派生。此次没有重新运行Skill/CLI，不能把旧源码审查当新策略运行验证。
 
-没有 SAPI 权限证据的测试环境不在新交易 Key 向导中启用；原 M1 测试只读例外保持。SDK/插件/环境转发和派生 CLI 的运行兼容性都未测，下一轮应先用合成凭据与拦截网络验证，真实账户由用户自行操作。本次没有产品代码、依赖 SHA、构建产物或运行数据变更。
+实施顺序：**A=core+Claude仅testnet/demo，先完成注入→Skill→模拟订单/撤单/减仓→审计→停用端到端；B=Claude开放prod并专项验收SAPI/两级/限额；C=DeepSeek，前置A/B门槛及DeepSeek沙箱收紧任务完成。** C开工核对产品ADR0005/提交/验收，新增资源/环境适配/PTY仍须回归。当前文档记录沙箱收紧已提交，不等同C通过。
+
+开发助手不读/填/打印真实Key，不运行Skill/CLI/私有请求或交易，不删数据。本轮只提交文档、不改代码/产品共享SHA。实际测试Key和订单由用户自行做，助手只验证合成数据；旧M1通过记录不能替代新功能。只读连接、只读Broker和第15节数据源Key隔离都不改变。
+
 ## 15. 最新方案交接：只读数据源 Tool
 
 本节为另一项**只出方案、待用户确认**的任务，不是第14节自动交易的实现，也不撤销其批准。共享仓库[业务第12节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md#12-只读数据源工具层2026-11-23待用户确认后开发)、[技术第14节](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md#14-只读数据源工具层2026-11-23-设计未实施)、[ADR0007](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0007-readonly-data-tools.md)为入口。
