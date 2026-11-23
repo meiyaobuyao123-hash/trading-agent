@@ -1,35 +1,37 @@
 # 给 Claude 的项目交接说明
 
-整理日期：2026-11-23。用途：让 Claude 理解现状、制定开发指令并审核 Codex 的工作。本次只整理交接文档，没有修改产品代码、重新构建或重跑完整验收。
+更新日期：2026-11-23。用途：让 Claude 理解现状、制定开发指令并审核 Codex 的工作。本轮同步四仓规则与实施方案，只有文档修改，没有重新构建或重跑产品验收。
 
 **一句话现状：两个独立 Mac Agent 客户端及共享只读交易所功能已实现并构建；还不是已完成真实账户、真实模型和全部安全验收的交易产品。没有交易执行功能。**
+
+**最新批准优先：** 用户本人已于 2026-11-23 明确允许两个产品的运行时 Agent 持专用币安实盘可交易 Key 全自动下单、使用受审的官方 CEX Skill，不要求逐笔确认、不强制默认测试网；仍禁止提现。规则已批准，代码尚未开发。本轮不读取真实 Key、不发私有请求/交易、不删数据。先读第 14 节与 trading-core ADR 0006/业务第 11 节/技术第 13 节，不能把旧提案确认或“凭据不给 Agent”当作新路径的永久禁令；原只读连接和 Broker 边界不变。
 
 ## 1. 目标、角色和当前边界
 
 目标是做出真正好用的交易 Agent。DeepSeek 与 Claude 是两个独立产品，可以各自发展，也可以以后组合；比较两者只是手段，不是目的。各产品的提示词、工具、编排、记忆不要求统一。
 
-用户准备让 Claude 负责理解项目、规划、拆解任务和审核，Codex 执行具体修改。交接本身不授权开发新交易能力、读取密钥、改变系统权限或切换实盘。
+用户准备让 Claude 负责理解项目、规划、拆解任务和审核，Codex 执行具体修改。币安 Agent 自动交易政策已有明确批准；本轮文件范围仍仅文档，不授权开发助手读取密钥、改变系统权限或代用户执行交易。
 
 - 只做 Mac 客户端；不做独立网页产品、手机 App、OAuth 或云端 Key 托管。Harness 的网页是桌面 App 内嵌界面，不是另行发布的网页产品。
 - M1：导航、只读连接、权限管理、资产查看；已实现。
-- M2：手动下单，以及 Agent 提案→用户确认→Agent 之外的硬风控→执行；**只有业务/技术方案，没有实现**。
+- 未来交易：新增已批准的币安 Agent 直持 Key 自动模式（第 14 节）；历史 M2 的手动/提案→确认→外部风控模式可选。两种都**没有实现**，不能混用保证。
 - 数据、执行、风控、回测、日志核心应是框架无关普通库，放 trading-core；目前只实现其中的只读部分，不能声称模拟盘、风控引擎或回测系统已经建好。
-- 未来能下单的第三方 MCP/Skill 不能直接交给 Agent；任何真实资金执行必须先获人工确认。
+- 新币安路径可给运行时 Agent 专用交易 Key 与受审官方 CEX Skill，无需逐笔人工确认；提现仍禁止。开发助手不能据此读取真实凭据或代执行，其他交易所不自动扩展。
 
-先读各仓库的 `AGENTS.md`。遇到计划外情况汇报，不用降低安全设置换取测试通过。不得把历史“待确认”文字当作尚未批准：M1方案与四项边界取舍已经获批；M2没有因此获批实施。
+先读各仓库的 `AGENTS.md`。遇到计划外情况汇报，不用降低安全设置换取测试通过。M1 及最新币安自动交易规则均已批准；本次仍只出实施方案，批准不等于已实现或已验收。旧“默认测试网/实盘逐笔确认”的历史条款不覆盖新自动路径。
 
 ## 2. 本地位置和四个独立仓库
 
 本地总目录：`/Users/wenruiwei/Desktop/deepseekBUSHU`。
 
-| 仓库 | 本地目录 | 职责 | 本次整理前 main 提交 |
+| 仓库 | 本地目录 | 职责 | 本轮文档变更前 main 基线 |
 | --- | --- | --- | --- |
-| [trading-agent](https://github.com/meiyaobuyao123-hash/trading-agent) | 总目录本身 | 整体方案、跨产品方向和文档 | b9ff6e0 |
-| [trading-agent-deepseek](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek) | deepseek-agent/ | 旧本机部署与 Tauri Mac 产品 | 57edb93 |
-| [trading-agent-claude](https://github.com/meiyaobuyao123-hash/trading-agent-claude) | claude-client/ | Electron + Claude Agent SDK Mac 产品 | b6cc865 |
+| [trading-agent](https://github.com/meiyaobuyao123-hash/trading-agent) | 总目录本身 | 整体方案、跨产品方向和文档 | bb14ea8 |
+| [trading-agent-deepseek](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek) | deepseek-agent/ | 旧本机部署与 Tauri Mac 产品 | 5a1a231 |
+| [trading-agent-claude](https://github.com/meiyaobuyao123-hash/trading-agent-claude) | claude-client/ | Electron + Claude Agent SDK Mac 产品 | 3b9f919 |
 | [trading-core](https://github.com/meiyaobuyao123-hash/trading-core) | trading-core/ | 共享 TS 核心、React UI、原生凭据服务 | ea88dfc |
 
-四仓此前已核实为 private。2026-11-23本次开始时，四个本地工作区均干净，HEAD如上；本说明及路线图更新会给整体文档仓库增加新提交。其他三个仓库本次不改。
+四仓此前已核实为 private。本轮开始四个工作区均干净，基线如上；本轮会给四仓分别增加规则/方案/路线图文档提交，产品源码、锁文件与现有运行依赖 SHA 不变。
 
 每个目录有自己的 `.git`。总仓库忽略三个子仓库，不是 Git submodule；clone 总仓库不会自动得到其他三仓。`shared/` 只剩历史文档入口，不是共享运行代码。不要挪动本地目录、重复 git init 或把子仓库加回总仓库。
 
@@ -44,6 +46,8 @@
 7. 建立 private trading-core，先写中文业务/技术/UI方案、调研及决定，用户确认后实施 M1。
 8. 实现共享只读连接、权限、资产、估算、状态/缓存和 UI，接入两个 Mac 客户端；执行离线、公开契约、原生、界面与发行验证，构建新 App/DMG，四仓提交推送。
 9. 如实留下未完成的 GUI 全量写入审计。后续又确认系统审计工具缺少可用的管理员授权；没有关闭 Chromium 安全机制、没有获得或索取管理员密码。
+10. 2026-11-23 收紧桌面 Harness 文件白名单，保留 trading/Keychain/Mach/task port/Apple Events 拒绝；合成金丝雀与 PTY、Rust、M1 串行、无 Key 发行窗口验证结果见 DeepSeek ADR 0005。Claude reset 已加显式确认默认拒绝，未执行正式删除。该任务没有修改共享 SHA。
+11. 本轮记录用户批准的币安 Agent 实盘自动交易规则，新增实施方案与官方 Skill/CLI 接口审查；没有实现交易代码、读取真实 Key 或执行交易。
 
 以上是历史工作，不代表今天重做了所有步骤或重新确认了外部状态。
 
@@ -57,7 +61,7 @@ Claude：Electron renderer─受限 preload─主进程──┘
          └─对话文本/审批；主进程 SDK─原生 claude 子进程─Anthropic API
 
 交易所秘密：原生 NSSecureTextField → 匿名管道 → Broker → 本产品 macOS Keychain
-页面/Agent/模型：只有非秘密视图与固定业务方法，没有秘密 getter、通用签名或网络代理
+原只读页面/Agent/模型：只有非秘密视图与固定业务方法，没有只读秘密 getter、通用签名或网络代理
 ```
 
 - 交易所 Broker 独立于 Harness/Claude Agent 子进程；不开放本机服务端口。
@@ -66,6 +70,8 @@ Claude：Electron renderer─受限 preload─主进程──┘
 - 两产品使用同一份 React UI 源码。DeepSeek 的 Harness 原生子 Webview不获得本地 shell 的 Tauri 能力；调用方检查 label/origin。备用独立 Harness 窗口已经写入方案与代码，但实际嵌入通过，未切换备用模式。
 - Claude 对话仍在受信 renderer 的独立 DOM 区域，**不是与交易所页分开的另一个 WebContents**；模型内容按文本处理，秘密输入另走原生进程。
 - 两产品的 Agent 子进程额外被系统 profile 限制 Keychain Mach 服务、私有任务端口/Apple Events 和相关文件访问。已验证的是指定直接访问被拒，不能夸大成抵御全部同用户恶意程序/管理员的绝对保证。
+
+以上是**当前已实现只读通路**。新增 Agent 交易 Key 将从独立 `.agent-trading` service 经宿主启动环境交给 Agent，不穿过原 Broker；文件沙箱与钥匙串直接访问拒绝保留，但无法再声称该新 Key 对 Agent 不可见。架构图与逐项文件映射见 trading-core 技术第 13 节。
 
 ## 5. M1已经批准并实现的业务取舍
 
@@ -151,9 +157,9 @@ Claude模型ID目前配置为 `claude-sonnet-5-5`、`claude-opus-5-5`、`claude-
 
 各有workspace/logs/cache/tmp及 `trading/`。Claude另有claude-config/sessions/chromium/runtime；DeepSeek另有harness/runtime/agents/webview等。`trading/connections.json`是非秘密连接与24小时内资产缓存，`audit.log`只有事件/时间/随机ID；资产/地址仍属隐私。
 
-交易所Keychain service为各自bundle id加 `.trading`；account包含交易所、环境和随机连接ID。模型Key和交易所Key分离。两个产品不共享连接或秘密。
+现有只读交易所 Keychain service 为各自 bundle id 加 `.trading`；account 含交易所、环境和随机连接 ID。新增计划使用独立 `.agent-trading` service，按环境/市场/随机 ID 保存；不自动迁移只读项。模型 Key、只读 Key、Agent 交易 Key 及另一产品项分开。
 
-Claude保持 `CLAUDE_CONFIG_DIR`、`CLAUDE_CODE_TMPDIR` 在本App数据，`settingSources: []`、关闭自动记忆，不加载用户 `~/.claude`；Electron的contextIsolation/sandbox保持开启。工具读workspace可允许，写/命令必须用户审批。
+Claude 当前保持 `CLAUDE_CONFIG_DIR`、`CLAUDE_CODE_TMPDIR` 在本 App 数据，`settingSources: []`、关闭自动记忆，不加载用户 `~/.claude`；Electron contextIsolation/sandbox 保持开启。未来交易模式用显式打包本地插件，不必启用 user/project 配置源；仅受审 CLI 自动批准，普通写文件/其他命令仍按原策略审批。实际代码尚未调整。
 
 App允许写本App数据、Caches/Preferences/Saved Application State/HTTPStorages下本bundle id条目及用户系统TMPDIR；这不等于Agent工具获准访问全部这些位置。禁止Documents/桌面/仓库/其他App/宿主~/.claude写入。
 
@@ -196,7 +202,7 @@ bash scripts/build-mac.sh
 
 历史实测普通文件内容体积约DeepSeek 918MiB / Claude 684MiB，DMG约594MiB / 324MiB；实际磁盘占用更大。瘦身未做。旧版仍运行时先正常退出再开新版，单实例可能把新启动导向旧进程。
 
-`--diagnostic-no-key` 使用本App数据下 `diagnostics/`；测试构建另用 `m1-validation/`。**先核对脚本：`release-electron.mjs`会清理diagnostics，UI测试会清理测试trading数据，旧Claude `scripts/verify-runtime.py` 的reset路径会删除正式DATA。不要未经核实执行reset/全新安装清理，不删除用户正式数据或钥匙串项。**
+`--diagnostic-no-key` 使用本 App 数据下 `diagnostics/`；测试构建另用 `m1-validation/`。**先核对脚本：`release-electron.mjs` 会清理 diagnostics，UI 测试会清理测试 trading 数据。Claude `verify-runtime.py reset` 已在 3b9f919 加保护：不带显式确认参数时以非 0 拒绝，并显示目标与“钥匙串项不会删除，需要先在 App 内断开连接”。这不是批准执行删除；本次仍不运行 reset 或删除正式数据/钥匙串项。**
 
 ## 10. 验证证据与不能夸大的结论
 
@@ -240,15 +246,15 @@ DeepSeek自动化因Mac WebDriver不能枚举多Webview主窗，使用仅测试f
 
 助手没有收到可验证的完整真实账户/真实模型验收记录；不能推断用户未做过任何手工尝试。请用户按清单反馈，不要求发Key或未脱敏日志。当前模型ID、地区访问、实盘权限组合仍需实际核对。
 
-未实现：手动下单、提案工具、执行器、真实资金能力、硬风控引擎、回测、共享行情/执行库、跨App实盘协调、HL API钱包。设计见业务/技术方案M2章节，不能直接当成可调用代码。
+未实现：新批准的币安 Agent 交易 Key/自动 Skill 通路、手动下单、提案工具、执行器、硬风控引擎、回测、共享行情/执行库、跨 App 实盘协调、HL API 钱包。自动路径见业务第 11/技术第 13 节；历史 M2 提案章节只作可选模式，不能直接当成可调用代码或当前强制确认规则。
 
 ## 12. 接手后的阅读和测试顺序
 
 1. 总仓库 `AGENTS.md`、本说明、`docs/roadmap.md`，再读目标子仓库AGENTS和README。
-2. trading-core 的 `docs/business-spec.md`、`tech-spec.md`、`research.md`、`docs/decisions/`、`packages/ui/DESIGN.md`。
+2. trading-core 的 ADR 0006、`docs/business-spec.md` 第 11 节、`tech-spec.md` 第 13 节及接口审查附表；再读原 M1 全文、`research.md`、其他决定和 `packages/ui/DESIGN.md`。
 3. `docs/test-report-m1.md` 和人工清单，区分已执行、合成、未执行、阻塞和不适用。
 4. 核对Git/锁文件/本机进程；不要相信旧PID、旧端口或旧运行状态一直有效。不要直接查看凭据文件或现有Keychain。
-5. 从明确的小任务开始，保持M1只读。涉及共享变更则升级完整SHA并回归两产品；涉及整体方向同步总仓库。
+5. 从明确的小任务开始，原 M1 通路保持只读；新自动交易用独立通路实施。真正实施共享代码后才升级产品完整 SHA 并回归，本次文档提交不升级；整体方向同步总仓库。
 
 常用无Key测试（在相应仓库运行）：
 
@@ -276,8 +282,23 @@ npm run test:initialize
 
 每次写清：目标、修改哪个仓库/文件范围、保持什么行为、禁止什么、具体验收、交付和提交要求。不要只说“把所有问题修好”。
 
-建议首批工作：先读状态并列出代码/文档/证据的实际差距；优先补完整GUI审计和用户人工验收发现的问题。若用户决定正式签名，再单独规划。不要未经授权跳到M2或接真实资金。
+建议先列出当前实现与新方案的差距，再按文件范围拆分任务。币安自动交易政策已经批准，无需重新询问是否允许实盘/逐笔确认；本轮仅文档，后续开发要有明确任务范围，不能借交接直接用真实 Key 下单。完整 GUI 审计、用户反馈和签名仍分别跟进。
 
 Codex每次回报应包含：改了什么及原因、运行过哪些测试及准确结果、没测什么、风险/阻塞、受影响仓库的提交和推送状态。每完成任务更新本仓库roadmap，重要决定写ADR，提交并推送；整体方向变化同步总仓库。
 
 本说明不是源码的替代，也不是完整安全认证。若Claude当前只能聊天、没有本机/私有仓库权限，请让用户附上本说明、方案和测试报告；不要假装已读取源码或已执行验证。
+
+## 14. 最新实施交接：Agent 交易 Key
+
+政策：用户本人 2026-11-23 已明确允许 Claude、DeepSeek 运行时 Agent 持专用币安实盘可交易 Key 全自动下单，包括官方 CEX Skill；不强制默认测试网、不逐笔人工确认，继续禁提现。开发助手/Codex 不读、不填、不打印真实凭据，不代用户交易；不提交秘密和运行数据。原只读连接/Broker 边界不变。四仓 AGENTS 的同名批准章节完全一致。
+
+先读共享仓库的 [ADR 0006](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/decisions/0006-approved-agent-live-trading.md)、[业务方案](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/business-spec.md)、[技术方案](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/tech-spec.md)。方案内每项设计注明未来文件，所有实现尚未开发：
+
+- 原生安全输入→独立 `<bundle>.agent-trading` Keychain；SAPI 明确无提现才保存/启用，无 IP 白名单显著警告，建议有限资金的专用子账户。与只读项、模型项、另一产品/环境分开，不自动升级连接。
+- Claude 在局部 `Agent.run` env 注入三变量，显式本地插件限定 Skill，保留 settingSources=[]、配置隔离和自动记忆关闭；同时调整 Skill 工具、PreToolUse/canUseTool 及 SDK 沙箱网络，不全局关闭审批/隔离。
+- DeepSeek 在 Rust `launch()` 的 Harness `Command.env` 注入，**还需产品 Cordis 子进程适配器**：官方 provider 会过滤 KEY/SECRET，必须经显式 spec.env 恢复三变量；不改 Harness 包源码。用资源 patch 挂载固定 Skill，不读/改旧部署 `.dsh/`，不加整个 HOME 白名单。
+- 唯一拟启用来源 Skill 为 `skills/binance/binance` 的本地受限派生版：Skill SHA `7d1b1f78d525f9e653b96819f91a549302fda1da`，CLI SHA `f7c7e4ee5e36f27e7712cfa28c91b1bc2597ae87`。已核对两模块 143 个 REST 调用，首批保留 66 项；原版有提现/划转/任意签名 request/profile 明文文件和在线安装，未来必须删减并在构建期离线打包，不能原样全开。上游实盘逐笔确认也要在派生说明中显式改成用户启用后的自动模式。
+- 一键停用/发现提现增权：先阻断新启动，停止 Agent 全后代和 PTY，再用不含 Key 的环境重启；提示用户到币安删除 Key、核对订单持仓，不自动撤单或平仓。轮询不是远端瞬时通知，失败/过期要暂停。
+- 审计记本产品 `agent-trading/audit.jsonl` 的安全交易摘要，禁止 Key/签名/完整请求。**App 限额、CLI 子命令限制、完整审计均不能强制约束已持 Key 的任意脚本**；任何继承环境的命令可读 Key，提示注入可能泄漏/误单，禁提现也可能亏损或强平。必须保留 ADR 中的风险说明，不包装成硬风控。
+
+没有 SAPI 权限证据的测试环境不在新交易 Key 向导中启用；原 M1 测试只读例外保持。SDK/插件/环境转发和派生 CLI 的运行兼容性都未测，下一轮应先用合成凭据与拦截网络验证，真实账户由用户自行操作。本次没有产品代码、依赖 SHA、构建产物或运行数据变更。
