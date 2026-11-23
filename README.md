@@ -17,13 +17,15 @@
 
 ## 接手指南
 
+交给 Claude 规划和审核时，先读[完整交接说明](docs/handoff-for-claude.md)；其中区分了实现、历史验收、未完成项与不能盲跑的测试脚本。
+
 先读本文件 → `AGENTS.md` → `docs/roadmap.md` → `docs/decisions/`。产品的启动、构建、配置、日志及已知问题到对应仓库的 README 查阅。新功能先读 trading-core 的 `docs/business-spec.md`、`docs/tech-spec.md` 和 `packages/ui/DESIGN.md`；旧 `shared/README.md` 仅为方案入口，不是运行依赖。
 
 ## 当前状态
 
 M1已实现：两个Mac客户端有统一的Agent/交易所/资产/设置导航、三所只读连接、原生安全输入和钥匙串、环境隔离及USDT估算。支持币安现货/U本位、OKX交易账户、Hyperliquid永续地址观察。DeepSeek保留原版Harness子视图，Claude保留现有对话和工具审批；旧部署未改。
 
-核心32项测试、21项无Key公开接口契约和两种Agent系统钥匙串拒绝检查已通过；最终构建、界面回归、截图、覆盖率和人工清单见 [M1测试报告](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/test-report-m1.md)。真实测试网凭据和真实模型会话由使用者操作，助手未读取真实秘密或发送模型请求。
+核心33项测试、21项无Key公开接口契约和两种Agent系统钥匙串拒绝检查已通过；最终构建、界面回归、截图、覆盖率和人工清单见 [M1测试报告](https://github.com/meiyaobuyao123-hash/trading-core/blob/main/docs/test-report-m1.md)。真实测试网凭据和真实模型会话由使用者操作，助手未读取真实秘密或发送模型请求。
 
 ## 范围与安全
 
