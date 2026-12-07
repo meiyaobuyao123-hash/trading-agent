@@ -2,6 +2,12 @@
 
 更新日期：2026-12-07。
 
+## 本机 Web 跨session审查（2026-12-07，仅审查）
+
+- 已完成rc.5生效配置与官方代码审查：共享登记/投影缓存/附件/上传索引/设置等确实持久化；全文SQLite未打开，没有在四个preset挂载历史检索工具。共享AGENTS/Skill、显式会话引用、fork及主动文件读取仍是跨会话信息路径，不据此声称绝对隔离。
+- 活跃外部品牌插件源码未直接读取，仍有审查缺口；详细路径与模块归属见[产品审查报告](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek/blob/main/docs/audits/2026-12-07-session-persistence.md)。
+- 用户明确取消步骤3/4：没有关闭/卸载插件、修改只读权限或执行A/B模型测试。审查时临时停止的Web已恢复正常运行；配置与审查前一致，无产品代码/依赖改动，不改Mac App/Claude/trading-core。
+
 ## 本机 Web 升级确认与执行（2026-12-07）
 
 - 用户在版本核实后明确选择A：仅deepseek-agent根npm部署从0.2.2-rc.1升级到精确0.2.2-rc.5，Node24.12.0保留；Mac App仍rc.1，Claude/trading-core及共享SHA不变。rc.5仍为预发布，不称为正式稳定版。
