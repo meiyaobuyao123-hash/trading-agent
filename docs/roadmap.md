@@ -2,6 +2,14 @@
 
 更新日期：2026-12-07。
 
+## 本机 Web 升级确认与执行（2026-12-07）
+
+- 用户在版本核实后明确选择A：仅deepseek-agent根npm部署从0.2.2-rc.1升级到精确0.2.2-rc.5，Node24.12.0保留；Mac App仍rc.1，Claude/trading-core及共享SHA不变。rc.5仍为预发布，不称为正式稳定版。
+- 升级前完整备份.dsh、项目workspace、.runtime/agents及部署清单/锁文件/脚本至产品`.runtime/backups/dsh-2026-12-07-041308/`，不跟随外部链接、不读取凭据值。npm安装、CLI版本、原启动脚本、HTTP健康与仅本机3080监听通过，保持服务运行。
+- 原8个会话文件及凭据文件元数据保留；49个原有非依赖数据文件中48个元数据不变，官方启动会重写cordis.yml生成空根，原副本保留。不把metadata核对当模型Key有效性或真实会话验收。
+- Computer Use官方组件已安装，未启用。已认证插件页GUI验证未完成：浏览器file入口被策略拒绝，普通HTTP入口需认证，没有绕过；用户需自行打开本机完整认证链接检查“插件→更多→实验性”，PTC、辅助功能/录屏与应用授权按官方说明完成。本次未发送模型/私有请求或代授权限。
+- 详细范围、备份、生成配置变化、未测项和回退边界见[产品ADR0008](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek/blob/main/docs/decisions/0008-local-web-harness-rc5-upgrade.md)。此前的同日调研段落保留历史；alpha升级和Mac客户端更新仍未批准实施。
+
 ## DeepSeek升级与Computer Use核实（2026-12-07，仅调研）
 
 - 用户询问是否应为电脑操作能力升级。两个本地Harness依赖清单及桌面实际安装均为`@deepseek-ai/dsh@0.2.2-rc.1`，内置Node24.12.0；所检查的两处`node_modules/@deepseek-ai`没有cua/computer-use组件。未读用户profile、凭据、日志或应用数据，因此不推断用户全部自定义插件状态。
