@@ -1,6 +1,16 @@
 # 整体路线图
 
-更新日期：2026-11-23。
+更新日期：2026-12-07。
+
+## DeepSeek升级与Computer Use核实（2026-12-07，仅调研）
+
+- 用户询问是否应为电脑操作能力升级。两个本地Harness依赖清单及桌面实际安装均为`@deepseek-ai/dsh@0.2.2-rc.1`，内置Node24.12.0；所检查的两处`node_modules/@deepseek-ai`没有cua/computer-use组件。未读用户profile、凭据、日志或应用数据，因此不推断用户全部自定义插件状态。
+- [rc.1官方Computer Use说明](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.2-rc.1/packages/experimental/cua-bundle/README.md)已列出macOS实验性、默认关闭、按需安装的官方组件，主要用于PTC会话；“上游已支持”不代表我们的App已打包、启用或验收。
+- 只读官方npm元数据核实：latest/next均为0.2.2-rc.5（2026-11-18发布，Node>=24.9.0）；alpha为0.2.3-alpha.4（2026-12-05发布，Node ^24.22.3 || >=26.13.1）。两者仍是预发布，不能把latest称为稳定正式版。[rc.5发布记录](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5)、[alpha.4发布记录](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4)。此次没有安装依赖或更新锁文件。
+- 新版[官方组件说明](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.4/packages/experimental/cua-bundle/README.md)覆盖Standard等非PTC会话的cua_run_code及随包原生helper。用户仍须手动授予辅助功能/录屏和应用访问授权；不能宣称升级即有电脑操作权限。
+- 兼容阻塞：新版[原生helper说明](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.4/packages/experimental/cua-macos/native/README.md)写明嵌套App会复制到`~/Library/Application Support/DeepSeek Harness/Computer Use/<runtime-key>/`，并用`/tmp/dsh-cua-<uid>` Unix socket。与本产品当前仅应用数据子目录可写的边界存在冲突；未实测，不擅自扩大白名单、改HOME或改官方源码。Unix socket不等于被禁止的TCP回环，须分别核实。
+- 建议而非已批准的实施决定：先评估默认发行线rc.5升级；Computer Use在独立测试数据/构建中单独接入，若需要最新非PTC等能力，再评估alpha.4并同步升级内置Node。保留现有可回退产物；覆盖启动/设置/工作区/PTY/M1嵌入/退出、文件与网络限制及helper生命周期回归。电脑操作会通过其他App间接访问数据，不能把文件沙箱或只读Broker描述为GUI操作的完整边界。
+- 当前状态：只完成只读核实及本路线图记录；产品代码、运行版本、配置、依赖SHA和系统权限均未改，未启用Computer Use、未请求模型/私有接口、未读写Key。升级目标、helper数据范围和可控制应用范围留到具体实施任务确定。
 
 ## Agent联网与回环隔离（2026-11-23，已实现）
 
