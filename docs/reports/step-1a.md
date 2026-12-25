@@ -1,5 +1,19 @@
 # 第 1A 步进度与验收报告
-## 任务 1.6 · 币安公开连通性
+
+后续以[0.3.0 总回归](step-1a-final.md)为准。下方早期 451 记录按当时的限制保留。新指令批准的新一轮三个合约公开地址均为 200。
+
+## 任务 1.6 重测 · 1.8 审查通过后
+
+2026-12-25 16:28:38 UTC，随包 Node 24.24.0 直接 GET，未带凭据或 Cookie，无重试、代理、镜像或重定向。依照升级补充方案第 11 节，第二项返回 451，立即停止全部后续币安请求。此项限制不影响任务 2。
+
+| 地址 | HTTP | 合法 JSON | 耗时 |
+| --- | --- | --- | --- |
+| `https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT` | 200 | 是 | 3,654 ms |
+| `https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT` | 451，访问受限 | 是 | 1,226 ms |
+| `https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1` | 未请求，上项 451 | — | — |
+| `https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1h&limit=1` | 未请求，上项 451 | — | — |
+
+## 任务 1.6 · 币安公开连通性（上轮）
 
 使用上一步随包的 Node 24.24.0，在 Harness 沙箱外清空继承环境后发起公开 GET，不含认证、Cookie 或代理，不跟随跳转。第一个请求未得到 HTTP 响应便断开。按用户决定暂停此项，未重试、未用镜像，不据此推断地区限制或永续接口的可用性。此项影响 1B，不阻止界面改造。
 
