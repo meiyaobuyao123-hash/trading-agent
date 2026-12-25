@@ -1,5 +1,7 @@
 # AI 编程助手协作规则
 
+> **DeepSeek 产品规则**以总仓库 [docs/specs/ 当前有效版本](docs/specs/README.md) 为准。发生冲突时按规格第 1.3 节处理，旧版 Agent 持有交易 Key 和 A/B/C 分期对 DeepSeek 失效。Claude 产品暂停开发，保留现状。
+
 本规则适用于整体方案仓库。本仓库只放文档，两个产品及共享层在本地原位置使用独立 Git 仓库；大仓库忽略 deepseek-agent/、claude-client/ 和 trading-core/。
 
 1. DeepSeek 与 Claude 是独立产品，提示词、工具、编排和记忆管理可独立设计；不强行统一。
