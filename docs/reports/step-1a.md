@@ -1,6 +1,49 @@
 # 第 1A 步进度与验收报告
 
-## 任务 1.5 构建中断
+## 任务 1.5 再次验收，发行资源加载检查失败
+
+**当前停在任务 1.5。** [界面文档及设计稿](../specs/README.md)已归档，提交 `bdadebf31ccdb7909e95037322d74d741be5cdf7`。核对了原文和解压后的 46 个设计文件，其中有 21 张图、21 个示例页、两套字体文件、许可证和说明。新顺序为 1.5 → 1.6 → 1.7 → Claude 审查 → 2 → 3 → 4。以下为本轮结果，后面的旧报告只供追溯。
+
+### 失败证据与规格问题
+
+在独立测试目录，用发行资源内的 Node 和产品入口加载相同补丁，沿用实际沙箱。工作区正确，认证后 HTTP 200。加载探针在 11 个观察包中命中 1 个。原始失败信息如下。
+
+```text
+dsh-computer-use not loaded
+dsh-cua loaded
+dsh-cua-macos not loaded
+AssertionError: 有可选组件被加载
+```
+
+- `desktop/runtime/trading/trading.patch.yml:12–17` 设置了 `ui-cua.disabled=true`、`ui-cua.config.enabled=false` 和 `cua-runtime.disabled=true`。合并配置的断言通过。
+- `desktop/scripts/check-packaged-runtime.py:44–47,60–65,110–115` 保留了原有的包级拒绝断言。Node 加载钩子只记录包名，同包的不同入口会得到相同结果。现有记录无法确定加载了哪个文件、由谁引入，也不能证明电脑操作已向模型开放或被完全隔离。没有把运行时失败归为测试误报。
+- 建议下一轮在独立测试中仅增加包内相对模块名和导入来源的记录，保留拒绝断言，先定位再决定是否需调整产品补丁。若确实需要改变验收定义，先提交证据供用户和 Claude 审查。本轮没有移除观察项、修改沙箱或尝试绕过。
+
+### 改动与验收对照
+
+命令从 `deepseek-agent/desktop/` 执行。测试版的前端、原生录入助手、内存 Broker 与 Tauri 构建按顺序准备。自动验收只使用新建的隔离目录。隔离-10 结果为**一致**。
+
+| 规则 | 代码或命令 | 结果 |
+| --- | --- | --- |
+| 升级-1～3、16 | `runtime/node-version.json`、`runtime/package*.json`、`scripts/test_paths.py`、`bash scripts/build-mac.sh` | 已构建 0.2.2 对照版，Harness 0.3.0-rc.4，Node 24.24.0。App 825.66 MiB，DMG 473,212,864 字节。未启动正式 App |
+| 隔离-1、7、13 | `node scripts/prepare-test-fixture.mjs`、`node scripts/frontend.mjs --m1-test`、`node node_modules/@tauri-apps/cli/tauri.js build --debug --features m1-test --config src-tauri/tauri.test.conf.json --target aarch64-apple-darwin --bundles app --no-sign --no-binary-patching --ci -- --locked` | 独立测试版构建成功。发行二进制不含两项测试参数。构建后恢复正式前端资源 |
+| 升级-5～12 | `scripts/check-trading-profile.py`、`scripts/web-entries.txt` | 合并配置 363 个组件路径，25 个停用项全部匹配。配置里仅启用 trading 预设。模拟新增未知项触发失败，负例通过。运行时工具清单仍待验证 |
+| 隔离-2～6、11、14 | `python3 -B -u scripts/test-isolation.py` 的静态检查、启动负例及串行 Rust 测试 | 静态负例 3 项、非法启动 9 项、验证助手拒绝正式标识均通过。常规 Rust 7 项通过，另 5 项分别由下两项执行 |
+| 升级-13、隔离-6～7 | `cargo test --manifest-path src-tauri/Cargo.toml --locked trading::profile_tests -- --ignored --test-threads=1`，另运行 `harness_keychain_isolation` | 模拟目录金丝雀、依赖隐藏、PTY、导出规则共 4 项通过。合成钥匙串隔离 1 项通过，仅清理本轮合成项 |
+| 升级-13 | `node scripts/test-network.mjs --deepseek-only`、共享层 `node node_modules/vitest/vitest.mjs run --no-file-parallelism` | 回环拒绝 5 项和公网 HTTPS 对照通过。共享层 4 个测试文件共 33 项通过 |
+| 升级-4、7、14 | `runtime/desktop-entry.mjs`、`scripts/check-packaged-runtime.py` | 构建清单 43,453 个常规文件均核对通过，发行资源共 43,466 个。独立 Harness 可就绪，但命中 dsh-cua，整个隔离套件退出码 1。独立子进程已退出，端口已释放 |
+| 升级-15 | 任务 4 验收助手 | 未开始，沿用新凭据元数据核对规则 |
+
+已解决上次的锁文件缺项。在 `desktop/package-lock.json`、`desktop/trading-runtime/package-lock.json` 各补一条 `bufferutil@4.1.0`，复用已锁定的 `node-gyp-build@4.8.4`。共享层依赖保持 `b668a43`。三处 npm ci 均成功。未修改旧 3080 部署、系统 Node、Claude 客户端或 Harness 包源码。
+
+### 尚未执行与交付状态
+
+- 同一套件后续的合成 Broker 设置重启、M1 窗口回归及退出检查、两个隔离目录安全扫描和反例未执行。按隔离-12 保留失败现场。
+- macOS 替身模型实际工具名、预置 MCP 反例、设置页入口和推荐卡片、合成会话和凭据跨版本往返、外发拦截、切换应用及关窗和 ⌘Q 回收均未验收。没有模型工具清单或双入口对照输出可交付。
+- 任务 1.6 未发出币安请求。任务 1.7 未改页面、未生成验收截图。任务 2～4 未开始。**待用户验收**的正式数据启动、DMG 安装页面和 Safari 留到后续交付。不要安装本轮对照包，原 0.2.0 已保留，本轮无须回退。
+- DeepSeek `codex/step-1a` 仍为 `b0394e13f7ea1a399fff96c287c34c48d49412dc`。未通过的升级留在本地，`git diff --stat` 为 15 个已跟踪文件，新增 4,642 行、删除 4,004 行。另有未跟踪的产品补丁、配置检查脚本和组件清单。共享层 `codex/step-1a` 仍为 `8a892d19dee641d7fbbb53a309e7bc81bf7144bb`，无差异。总仓库仅提交归档、进度与报告。
+
+## 历史记录 · 任务 1.5 第一次构建中断（锁文件问题已解决）
 
 用户批准的[补充方案 V1.0](../specs/币安行情与Harness升级_方案和开发指令_V1.0_20261224.md)已按原文核对并归档到 `540cea632f318348fee157c33876961d57c0dadf`。下方 Safari 预检为历史记录。后续 Chrome 自动验收，Safari 交用户手动验收，无需修改系统权限。
 
