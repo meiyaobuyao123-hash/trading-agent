@@ -1,0 +1,6 @@
+# 官方做法：不加载官方品牌插件，换成自己的插件占用同样的位置。
+- id: ui-brand-official
+  disabled: true
+- insert:
+    - id: ui-brand-moneyagent
+      name: ./brand/lib/index.js

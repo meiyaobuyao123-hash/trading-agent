@@ -1,4 +1,16 @@
 # 第 1A 步进度与验收报告
+## 任务 1.6 · 币安公开连通性
+
+使用上一步随包的 Node 24.24.0，在 Harness 沙箱外清空继承环境后发起公开 GET，不含认证、Cookie 或代理，不跟随跳转。第一个请求未得到 HTTP 响应便断开。按用户决定暂停此项，未重试、未用镜像，不据此推断地区限制或永续接口的可用性。此项影响 1B，不阻止界面改造。
+
+| 请求 | HTTP | JSON | 耗时 |
+| --- | --- | --- | --- |
+| 现货价格 `data-api.binance.vision/api/v3/ticker/price` | 无，ECONNRESET | 无响应可解析 | 7,166 ms |
+| 永续标记价 `fapi.binance.com/fapi/v1/premiumIndex` | 未发出 | 未测 | — |
+| 永续资金费率 `fapi.binance.com/fapi/v1/fundingRate` | 未发出 | 未测 | — |
+| 永续持仓量 `fapi.binance.com/futures/data/openInterestHist` | 未发出 | 未测 | — |
+
+任务 1.7 按用户批准的新方法通过了收尾文档第 5.1 节验收。[界面验收报告](step-1.7-ui.md)含键盘五项、草稿像素与三次加载计数、隔离复测和截图。按 MoneyAgent 开发包 V2.0 的顺序，改名和 Claude 审查后才重测公开连通性。本轮未重测，也未进入任务 2。
 
 ## 任务 1.5 · 修正分组停用规则后的验收
 

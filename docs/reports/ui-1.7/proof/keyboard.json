@@ -1,0 +1,8 @@
+{
+  "responder": "wry::wkwebview::class::wry_web_view::WryWebView0.57.3",
+  "inside": true,
+  "active": true,
+  "keyWindow": true,
+  "focused": true,
+  "altKey": false
+}

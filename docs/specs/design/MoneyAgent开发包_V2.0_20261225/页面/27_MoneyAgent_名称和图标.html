@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyAgent 名称和图标</title>
+<style>
+@font-face{font-family:'Geist';src:url(../fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+body{margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.m{font-family:'Geist Mono',Menlo,monospace}
+.g{color:#566072}
+.p1,.p2,.p3,.pl{height:40px;padding:0 16px;border-radius:9px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+.p1{border:0;background:#1A56F0;color:#FFFFFF;font-weight:600}
+.p2{border:1px solid #D0D7E2;background:#FFFFFF;color:#0B1220}
+.p3{border:1px solid #E9B9B7;background:#FFFFFF;color:#B42825;font-weight:600}
+.pl{border:0;background:#C2410C;color:#FFFFFF;font-weight:600}
+.off{border:0;background:#E6EAF0;color:#566072;font-weight:600;cursor:default}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th{padding:10px 12px;text-align:left;font-weight:400;font-size:12px;color:#566072;border-bottom:1px solid #E6EAF0;white-space:nowrap}
+.t td{padding:13px 12px;border-bottom:1px solid #EFF2F6;white-space:nowrap;vertical-align:middle}
+.t tbody th{padding:13px 12px;border-bottom:1px solid #EFF2F6;color:#0B1220;font-size:13px;font-weight:600}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.r{text-align:right!important}
+.kv{min-height:34px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #EFF2F6}
+.card{box-sizing:border-box;border:1px solid #D9DFE8;border-radius:12px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.cell{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cap{font-size:13px;font-weight:600}
+</style>
+</head>
+<body>
+<main style="min-height: 100vh; box-sizing: border-box; padding: 40px; background: #F3F5F8; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 13px; line-height: 1.5; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px 28px; align-items: start; align-content: start">
+<section class="cell"><span class="cap">应用图标</span><div class="card" style="min-height: 220px; align-items: center; justify-content: center; padding: 28px"><svg width="128" height="128" viewBox="0 0 32 32" role="img" aria-label="MoneyAgent 图标"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"></path><path d="M25 12l-5 3 5 3z" fill="#4D82FF"></path></svg></div><span class="g">Dock、启动台和安装包都用这个</span></section>
+<section class="cell"><span class="cap">左上角</span><div class="card" style="min-height: 220px; align-items: center; justify-content: center; padding: 28px"><div style="display: flex; align-items: center; gap: 6px"><svg width="24" height="24" viewBox="0 0 32 32" role="img" aria-label="MoneyAgent 图标"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"></path><path d="M25 12l-5 3 5 3z" fill="#4D82FF"></path></svg><strong style="font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em">MoneyAgent</strong></div></div><span class="g">图标 24，文字 18 / 600。替换原来的标志和名称</span></section>
+<section class="cell"><span class="cap">新会话首页</span><div class="card" style="min-height: 220px; align-items: center; justify-content: center; padding: 28px"><div style="display: flex; align-items: center; gap: 10px"><svg width="34" height="34" viewBox="0 0 32 32" role="img" aria-label="MoneyAgent 图标"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"></path><path d="M25 12l-5 3 5 3z" fill="#4D82FF"></path></svg><span style="font-size: 26px; font-weight: 500">MoneyAgent</span><span style="height: 20px; padding: 0 8px; border-radius: 10px; background: #E4ECFD; color: #1B3A8A; font-size: 12px; line-height: 20px; align-self: flex-start">预览版</span></div></div><span class="g">图标 34。字号和位置沿用原界面，“预览版”保留</span></section>
+</main>
+</body>
+</html>

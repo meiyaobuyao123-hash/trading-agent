@@ -1,0 +1,378 @@
+diff --git a/packages/ui/src/index.tsx b/packages/ui/src/index.tsx
+index d6201c6..5c0b81f 100644
+--- a/packages/ui/src/index.tsx
++++ b/packages/ui/src/index.tsx
+@@ -17,8 +17,13 @@ const states: Record<string,string> = { disconnected: '未连接', validating: '
+ const kindNames: Record<string,string> = { spot: '现货', usdm: 'U 本位合约', trading: '交易账户', perpetual: '永续合约' };
+ const empty: View = { connections: [], snapshots: [], settings: { appearance: 'system' } };
+ const envName = (e: Environment) => e === 'test' ? '测试网' : '实盘';
+-const amount = (s?: string | null) => s == null || s === '' ? '—' : s.replace(/^-/, '−');
+-const short = (s:string) => [...s].length > 12 ? [...s].slice(0,12).join('')+'…' : s;
++const group = (s:string) => s.replace(/^(−?)(\d+)/,(_,g:string,d:string)=>g+d.replace(/\B(?=(\d{3})+$)/g,','));
++const amount = (s?: string | null) => s == null || s === '' ? '—' : group(s.replace(/^-/, '−'));
++const cash = (s:string) => { const [a,b='']=s.split('.'); return a+'.'+b.padEnd(2,'0'); };
++const two = (n:number) => String(n).padStart(2,'0');
++const clock = (t:number) => { const d=new Date(t),n=new Date(); const hm=two(d.getHours())+':'+two(d.getMinutes()), md=two(d.getMonth()+1)+'-'+two(d.getDate());
++  return d.toDateString()===n.toDateString() ? hm+':'+two(d.getSeconds()) : d.getFullYear()===n.getFullYear() ? md+' '+hm : d.getFullYear()+'-'+md+' '+hm; };
++const short = (s:string) => [...s].length > 20 ? [...s].slice(0,20).join('')+'…' : s;
+ const reason = {missing_price:'缺少同所换算行情', stale_price:'行情已过期', invalid_price:'行情无效'};
+ const codes = {binance:'BN',okx:'OK',hyperliquid:'HL'};
+ const nav = {
+@@ -38,17 +43,18 @@ function guide(i: ConnectionInput): string {
+ }
+ 
+ type Column = string | undefined;
+-function AssetsTable({title,columns,rows,numeric,pnl,received}:{
+-  title:string;columns:string[];rows:Column[][];numeric:number[];pnl?:number;received:boolean;
++function AssetsTable({title,columns,rows,numeric,pnl,mono,widths,received}:{
++  title:string;columns:string[];rows:Column[][];numeric:number[];pnl?:number;mono?:number;widths:number[];received:boolean;
+ }) {
+   return <section className="tc-ledger" aria-label={title}>
+     <h2>{title} <small>{rows.length}</small></h2>
+     <div className="tc-table-wrap" tabIndex={0}><table>
++      <colgroup>{widths.map((w,i)=><col key={i} style={{width:w+'%'}}/>)}</colgroup>
+       <thead><tr>{columns.map((c,i)=><th key={c} className={numeric.includes(i)?'num':''}>{c}</th>)}</tr></thead>
+       <tbody>{rows.map((row,n)=><tr key={n}>{row.map((v,i)=>{
+         const sign = i===pnl && v!=null ? Math.sign(Number(v)) : 0;
+         const formatted = numeric.includes(i) ? amount(v) : v || '—';
+-        return <td key={columns[i]} className={(numeric.includes(i)?'num ':'')+(sign>0?'gain':sign<0?'loss':'')}>
++        return <td key={columns[i]} className={(numeric.includes(i)?'num ':i===mono?'mono ':'')+(sign>0?'gain':sign<0?'loss':'')}>
+           {sign>0 && !formatted.startsWith('+')?'+':''}{formatted}
+         </td>;
+       })}</tr>)}</tbody>
+@@ -74,27 +80,26 @@ function Assets({active,now,snapshots}:{active:Connection[];now:number;snapshots
+     {(old || unhealthy.length>0 || snapshots.some(s => s.partial) || snapshots.length<active.length) &&
+       <p className="tc-warning">当前连接异常、数据部分缺失或可能过期，估算总值不完整。请刷新后核对。</p>}
+     <div className="tc-summary">
+-      <section><p>USDT 估算总值</p><strong data-testid="estimate">{amount(total)} <small>USDT</small></strong>
++      <section><p>估算总值</p><strong data-testid="estimate">{amount(total)} <small>USDT</small></strong>
+         <p>{active.length} 个账户里有 {priced.length} 个能换算，不等于可提金额</p></section>
+       {!!omitted.size && <section><p>没有换算的</p>
+-        {[...omitted].sort().map(([currency,v])=><strong key={currency}>{amount(v.toFixed())} <small>{currency}</small></strong>)}
++        {[...omitted].sort().map(([currency,v])=><strong key={currency}>{amount(cash(v.toFixed()))} <small>{currency}</small></strong>)}
+         <p>{[...new Set(snapshots.filter(s=>!priced.includes(s)).flatMap(s=>s.estimate.excluded.map(e=>reason[e.reason])))].join('、') || '不在当前可估值账户内'}</p>
+       </section>}
+     </div>
+-    <p className="tc-muted">仅使用同一交易所公开行情 · 不代表可提现金额</p>
+-    {!!quoteBuckets.size && <div className="tc-buckets">按报价币分别汇总（原币净权益，未换算）
+-      {[...quoteBuckets].map(([currency,value])=><span key={currency}>{amount(value.toFixed())} {currency}</span>)}</div>}
+-    {!!excluded.length && <details><summary>没计入估算的币种（{excluded.length}）</summary>
+-      {excluded.map((e,i)=><p key={i}>{e.alias} · {e.asset} <span className="num">{amount(e.quantity)}</span> · {reason[e.reason]}</p>)}</details>}
+     <AssetsTable title="余额" columns={['币种','账户','总量','净额','可用','占用','负债']} received={!!snapshots.length}
+-      numeric={[2,3,4,5,6]} rows={snapshots.flatMap(s=>s.balances.map(r=>[r.asset,alias(s),r.total,r.net,r.free,r.used,r.debt]))}/>
+-    <AssetsTable title="持仓" columns={['标的','账户','方向','币数量','合约张数','入场价','标记价','强平价','保证金模式','杠杆','未实现盈亏']}
+-      numeric={[3,4,5,6,7,9,10]} pnl={10} received={!!snapshots.length}
+-      rows={snapshots.flatMap(s=>s.positions.map(r=>[r.market,alias(s),r.side==='long'?'多':'空',r.quantity,r.contracts,r.entryPrice,r.markPrice,r.liquidationPrice,r.marginMode,r.leverage,r.unrealizedPnl]))}/>
+-    <AssetsTable title="普通挂单" columns={['标的','账户','方向','类型','价格','数量','剩余','状态','创建时间']}
+-      numeric={[4,5,6,8]} received={!!snapshots.length}
+-      rows={snapshots.flatMap(s=>s.orders.map(r=>[r.market,alias(s),r.side,r.type,r.price,r.quantity,r.remaining,r.status,r.createdAt?new Date(r.createdAt).toLocaleString():undefined]))}/>
+-    <footer className="tc-notes">{snapshots.map(s=><span key={s.connectionId}>{alias(s)} · 数据截至 <time>{new Date(s.fetchedAt).toLocaleTimeString()}</time>
++      numeric={[2,3,4,5,6]} widths={[11,21,14,14,14,14,12]} rows={snapshots.flatMap(s=>s.balances.map(r=>[r.asset,alias(s),...[r.total,r.net,r.free,r.used,r.debt].map(v=>v&&['USD','USDC','USDT'].includes(r.asset)?cash(v):v)]))}/>
++    <AssetsTable title="持仓" columns={['标的','账户','方向','数量','张数','入场价','标记价','强平价','保证金','杠杆','未实现盈亏']}
++      numeric={[3,4,5,6,7,9,10]} widths={[10,15,6,8,6,10,10,10,8,6,11]} pnl={10} received={!!snapshots.length}
++      rows={snapshots.flatMap(s=>s.positions.map(r=>[r.market,alias(s),r.side==='long'?'多':'空',r.quantity,r.contracts,r.entryPrice,r.markPrice,r.liquidationPrice,r.marginMode,r.leverage&&r.leverage+'x',r.unrealizedPnl]))}/>
++    <AssetsTable title="普通挂单" columns={['标的','账户','方向','类型','价格','数量','剩余','状态','下单时间']}
++      numeric={[4,5,6]} mono={8} widths={[11,17,8,8,11,10,10,10,15]} received={!!snapshots.length}
++      rows={snapshots.flatMap(s=>s.orders.map(r=>[r.market,alias(s),r.side,r.type,r.price,r.quantity,r.remaining,r.status,r.createdAt?clock(r.createdAt):undefined]))}/>
++    <details className="tc-more"><summary>换算明细{!!excluded.length && `（${excluded.length} 个币种没计入）`}</summary>
++      <p>只用同一交易所的公开行情换算，不代表可提现金额。</p>
++      {!!quoteBuckets.size && <p>按报价币分别汇总（未换算）：{[...quoteBuckets].map(([c,v])=><span key={c} className="num">{amount(cash(v.toFixed()))} {c}</span>)}</p>}
++      {excluded.map((e,i)=><p key={i}>{e.alias} · {e.asset} <span className="num">{amount(e.quantity)}</span> · {reason[e.reason]}</p>)}</details>
++    <footer className="tc-notes">{snapshots.map(s=><span key={s.connectionId}>{alias(s)} · 数据截至 <time>{clock(s.fetchedAt)}</time>
+       {now-s.fetchedAt>300_000?'（已过期）':now-s.fetchedAt>90_000?'（可能过期）':''}</span>)}
+       {snapshots.flatMap(s=>s.warnings).map((w,i)=><span key={i}>{w}</span>)}
+       <span>挂单不含条件单和算法单，本页不能交易</span></footer>
+@@ -207,6 +212,7 @@ function Shell({ bridge, options }: { bridge: Bridge; options: ShellOptions }) {
+   const active = selected === 'all' ? visible : visible.filter(c => c.id === selected);
+   const snapshots = view.snapshots.filter(s => active.some(c => c.id === s.connectionId));
+ 
++  const brief = (c: Connection) => c.error ? c.error.message : c.venue==='hyperliquid' ? '地址观察，只能看' : c.venue==='binance' && c.environment==='test' ? '测试网查不到权限' : '权限已校验，只读';
+   const notice = (c: Connection) => c.venue === 'hyperliquid' ? '观察模式（只读）' : c.venue === 'binance' && c.environment === 'test'
+     ? '测试网无法校验权限（测试网无真实资金）' : '权限已校验 · 只读';
+ 
+@@ -260,21 +266,22 @@ function Shell({ bridge, options }: { bridge: Bridge; options: ShellOptions }) {
+                 return <tr key={c.id} className={manage===c.id?'tc-selected':''}>
+                   <td><div className="tc-identity"><b>{codes[c.venue]}</b><div><strong>{c.alias}</strong><p>{names[c.venue]} · {kindNames[c.kind]}</p></div></div></td>
+                   <td><i className={'tc-dot '+(unknown?'degraded':c.state)}/>{unknown?'权限未校验':states[c.state]}
+-                    <p>{notice(c)}</p>{c.error && <p className="tc-error" role="alert">{c.error.message}</p>}</td>
+-                  <td><time>{c.checkedAt?new Date(c.checkedAt).toLocaleString():'—'}</time></td>
++                    <p className={c.error?'tc-wrong':''} title={c.error?.message} role={c.error?'alert':undefined}>{brief(c)}</p></td>
++                  <td><time>{c.checkedAt?clock(c.checkedAt):'—'}</time></td>
+                   <td><button aria-expanded={manage===c.id} onClick={()=>setManage(manage===c.id?'':c.id)}>管理</button></td>
+                 </tr>;
+               })}
+               {(Object.keys(names) as Venue[]).filter(v=>!visible.some(c=>c.venue===v)).map(v=><tr key={v}>
+                 <td><div className="tc-identity"><b className="tc-missing">{codes[v]}</b><div><strong>{names[v]}</strong>
+-                  <p>{v==='hyperliquid'?'永续合约 · 地址观察':v==='okx'?'交易账户 · 只读':'现货 / U 本位 · 只读'}</p></div></div></td>
+-                <td><i className="tc-dot"/>未连接</td><td>—</td><td><button className="tc-link" onClick={e=>start(e.currentTarget,v)}>连接</button></td>
++                  <p>{'还没有连接'}</p></div></div></td>
++                <td><span className="tc-muted">—</span></td><td>—</td><td><button className="tc-link" onClick={e=>start(e.currentTarget,v)}>连接</button></td>
+               </tr>)}</tbody>
+             </table></div>
+-            {management && <section className="tc-manage"><div><h2>管理 {management.alias}</h2>
+-              <p>环境不可直接切换。断开后，交易所的 Key 仍然有效。</p></div>
+-              <button className="tc-danger" onClick={e=>{trigger.current=e.currentTarget;setDisconnect(management);setError('');}}>断开</button></section>}
+-            <footer className="tc-notes">凭据仅存本 App 钥匙串，不会交给 Agent</footer>
++            {management && <section className="tc-manage"><h2>管理 {management.alias}</h2><div>
++              <section><h3>连接权限</h3><p>{notice(management)}</p>{management.error && <p className="tc-wrong">{management.error.message}</p>}</section>
++              <section><h3>断开只读连接</h3><p>不再更新余额和持仓，删除本机缓存。环境不可直接切换。断开后，交易所的 Key 仍然有效。</p>
++                <button className="tc-danger" onClick={e=>{trigger.current=e.currentTarget;setDisconnect(management);setError('');}}>断开</button></section></div></section>}
++            <footer className="tc-notes"><span>凭据仅存本 App 钥匙串，不会交给 Agent</span><span>能提现的 Key 一律不保存</span></footer>
+           </>}
+           {!loading && page==='assets' && !!visible.length && <Assets active={active} snapshots={snapshots} now={now}/>}
+           {page==='settings' && <div className="tc-preferences"><aside>
+@@ -288,9 +295,9 @@ function Shell({ bridge, options }: { bridge: Bridge; options: ShellOptions }) {
+       </div>
+     </div>
+     {wizard>0 && <div className="tc-overlay"><section className="tc-dialog" role="dialog" aria-modal="true" aria-labelledby="tc-wizard-title">
+-      <div className="tc-dialog-heading"><h2 id="tc-wizard-title">连接{wizard===1?'交易所':names[input.venue]}</h2>
+-        <button aria-label="取消连接" onClick={cancel}>×</button></div>
+-      <ol>{steps.map((v,i)=><li key={v} aria-current={wizard===i+1?'step':undefined} className={i<wizard?'tc-progress':''}>{v}</li>)}</ol>
++      <div className="tc-dialog-heading"><h2 id="tc-wizard-title">{wizard===1?'连接交易所':input.venue==='binance'?'连接币安':'连接 '+names[input.venue]}</h2>
++        <button aria-label="取消连接" onClick={cancel}><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
++      <ol>{steps.map((v,i)=><li key={v} aria-current={wizard===i+1?'step':undefined} className={i<wizard-1?'tc-progress tc-done':i<wizard?'tc-progress':''}>{v}</li>)}</ol>
+       <div className="tc-dialog-body" key={wizard}>
+         {error && <p className="tc-error" role="alert">{error}</p>}
+       {wizard===1 && <><label>交易所<select aria-label="交易所" value={input.venue} onChange={e => { const v=e.target.value as Venue; setInput({...input,venue:v,kind:v==='binance'?'spot':v==='okx'?'trading':'perpetual',address:undefined}); }}>
+@@ -301,20 +308,22 @@ function Shell({ bridge, options }: { bridge: Bridge; options: ShellOptions }) {
+         </div><label>连接名称<input aria-label="连接名称" value={input.alias} maxLength={40} onChange={e => setInput({...input,alias:e.target.value})}/></label>
+         <p className="tc-muted">保存后不能直接切换环境。换环境需要重新填写并校验；两个客户端分别连接。</p>
+       </>}
+-      {wizard===2 && <><h3>{names[input.venue]} · {envName(input.environment)} · {kindNames[input.kind]}</h3>
+-        {input.venue==='hyperliquid' ? <><p className="tc-tag">观察模式（只读）</p><p>只填写主钱包公开地址。无需私钥或API钱包授权，不验证地址所有权。</p><label>主钱包地址<input aria-label="主钱包地址" placeholder="0x…" value={input.address??''} onChange={e => setInput({...input,address:e.target.value.trim()})}/></label></> : <>
+-          <p>在交易所的 API 管理页面手动创建专用 Key，仅保留读取；禁止提现和交易/划转权限。</p>
+-          {input.environment==='test' && input.venue==='binance' ? <p className="tc-warning">测试网无法校验权限（测试网无真实资金）</p> : <p>保存前会核对当前权限，无法确认时不保存。</p>}
+-          <p>{input.venue==='okx'?'模拟盘需单独创建模拟API；需要 API Key、Secret、Passphrase。':'现货与合约测试Key来自对应测试环境；需要 API Key、Secret。'}</p>
+-          <button onClick={() => options.openGuide?.(guide(input))}>打开官方创建说明 ↗</button><p className="tc-muted">下一步将在 macOS 原生安全面板输入，凭据不会进入聊天或网页表单。</p></>}
++      {wizard===2 && <>{hl && <p className="tc-muted">{names[input.venue]} · {envName(input.environment)} · {kindNames[input.kind]} · 观察模式（只读）</p>}
++        {input.venue==='hyperliquid' ? <><label>主钱包地址<input aria-label="主钱包地址" placeholder="0x…" value={input.address??''} onChange={e => setInput({...input,address:e.target.value.trim()})}/></label><ul className="tc-perms"><li>只能看，不能下单</li><li>不需要私钥，也不要填私钥</li><li>不验证这个地址是不是你的</li></ul></> : <>
++          <p className="tc-lead">在{names[input.venue]}{envName(input.environment)}的 API 管理页，新建一个<strong>只读</strong> Key，用于{kindNames[input.kind]}。</p>
++          <ul className="tc-perms"><li>读取<b className="gain">打开</b></li><li>交易、划转<span className="tc-muted">关闭</span></li><li>提现<b className="loss">必须关闭</b></li></ul>
++          <button aria-label="打开官方创建说明" onClick={() => options.openGuide?.(guide(input))}>打开官方创建说明<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 10l6-6M5 4h5v5"/></svg></button>
++          {input.environment==='test' && input.venue==='binance' ? <p className="tc-warning">测试网无法校验权限（测试网无真实资金），请自己确认提现已经关闭。</p> : <p className="tc-muted">保存前会核对当前权限，无法确认时不保存。</p>}
++          <p className="tc-muted">{input.venue==='okx'?'模拟盘需单独创建模拟API；需要 API Key、Secret、Passphrase。':'现货与合约测试Key来自对应测试环境；需要 API Key、Secret。'}</p></>}
+       </>}
+       {wizard===3 && <><h3>{input.venue==='hyperliquid'?'校验观察地址':'安全输入与校验'}</h3><p>校验所选环境的读取连接，尚不保存凭据。请勿输入主钱包私钥或账户登录密码。</p><p className="tc-muted">{hl?'只读取公开信息。':'请在 macOS 原生安全面板中输入，页面不会收集凭据。'}</p>{busy&&<div className="tc-skeleton" aria-label="正在校验"><div/><div/></div>}</>}
+-      {wizard===4 && draft && <><h3>连接可用，请核对后保存</h3><p>{draft.input.alias} · {names[draft.input.venue]} · {envName(draft.input.environment)} · {kindNames[draft.input.kind]}</p>
+-        <p className={draft.permission.verified?'tc-muted':'tc-warning'}>{draft.permission.source==='binance_test_unverified'?'测试网无法校验权限（测试网无真实资金）':draft.input.venue==='hyperliquid'?'观察模式（只读）':'权限已校验 · 不含提现权限'}</p>
+-        <p>数据已取得。保存后仅用于本机，已有环境不能直接切换。</p> </>}
++      {wizard===4 && draft && <><h3>连接可用，请核对后保存</h3><dl className="tc-kv"><div><dt>名称</dt><dd>{draft.input.alias}</dd></div><div><dt>账户</dt><dd>{names[draft.input.venue]} · {kindNames[draft.input.kind]}</dd></div><div><dt>环境</dt><dd>{envName(draft.input.environment)}</dd></div>
++        <div><dt>权限</dt><dd className={draft.permission.verified?'':'tc-warn'}>{draft.permission.source==='binance_test_unverified'?'测试网无法校验权限（测试网无真实资金）':draft.input.venue==='hyperliquid'?'观察模式（只读）':'权限已校验 · 不含提现权限'}</dd></div></dl>
++        <p className="tc-muted">数据已取得。保存后仅用于本机，已有环境不能直接切换。</p> </>}
+       </div>
+-      <footer><button onClick={cancel}>取消</button>
+-        {(wizard===2 || wizard===3) && <button disabled={busy} onClick={()=>setWizard(wizard-1)}>返回</button>}
++      <footer>{wizard===2 && !hl && <span className="tc-muted">下一步将在 macOS 原生安全面板输入，凭据不会进入聊天或网页表单。</span>}
++        {(wizard===1 || wizard===4) && <button onClick={cancel}>取消</button>}
++        {(wizard===2 || wizard===3) && <button disabled={busy} onClick={()=>setWizard(wizard-1)}>上一步</button>}
+         {wizard<3 && <button className="tc-primary" disabled={!input.alias.trim() || (wizard===2 && hl && !/^0x[a-fA-F0-9]{40}$/.test(input.address??''))} onClick={()=>setWizard(wizard+1)}>下一步</button>}
+         {wizard===3 && <button className="tc-primary" disabled={busy} onClick={validate}>{busy?'正在校验…':input.venue==='hyperliquid'?'读取公开账户':'打开安全输入面板'}</button>}
+         {wizard===4 && draft && <button className="tc-primary" disabled={busy} onClick={() => void run(async () => { apply(await bridge.save(draft.id)); setWizard(0); setDraft(null); setSelected('all'); setPage('exchanges'); setEnvironment(draft.input.environment); })}>{busy?'保存中…':draft.input.venue==='hyperliquid'?'保存观察地址':'保存到钥匙串'}</button>}
+diff --git a/packages/ui/src/style.css b/packages/ui/src/style.css
+index 640f2a0..6fea6a9 100644
+--- a/packages/ui/src/style.css
++++ b/packages/ui/src/style.css
+@@ -12,6 +12,7 @@
+   --tc-text: #0B1220;
+   --tc-muted: #566072;
+   --tc-accent: #1A56F0;
++  --tc-accent-hover: #1546CC;
+   --tc-accent-soft: #EAF0FF;
+   --tc-accent-line: #C9D8FF;
+   --tc-gain: #0A7A50;
+@@ -53,41 +54,43 @@ body,h1,h2,h3,p,ol{margin:0}
+ .tc-shell h3{font-size:14px}
+ .tc-shell :is(small,.tc-muted,.tc-notes,.tc-table-empty){color:var(--tc-muted);font-size:12px;font-weight:400}
+ .tc-shell :is(button,input,select){font:inherit;color:inherit;background:var(--tc-bg);border:1px solid var(--tc-border);border-radius:var(--tc-round);height:40px;padding:0 16px}
+-.tc-shell button{cursor:pointer;font-weight:500;white-space:nowrap;transition:background-color .14s,border-color .14s}
++.tc-shell button{cursor:pointer;font-weight:400;white-space:nowrap;transition:background-color .14s,border-color .14s}
+ .tc-shell button:disabled{cursor:default;background:var(--tc-fill);color:var(--tc-muted);border-color:var(--tc-border)}
+ .tc-shell :is(input,select){border-color:var(--tc-border-input);padding:0 12px;min-width:0}
+ .tc-shell input::placeholder{color:var(--tc-muted);opacity:1}
+ .tc-shell :focus-visible{outline:2px solid var(--tc-accent);outline-offset:2px}
+-.tc-shell button:not(:disabled):hover{border-color:var(--tc-accent);color:var(--tc-accent)}
+-.tc-shell button.tc-primary:not(:disabled){background:var(--tc-accent);color:var(--tc-bg);border-color:var(--tc-accent);font-weight:600}
+-.tc-shell button.tc-primary:hover:not(:disabled){background:var(--tc-text);border-color:var(--tc-text)}
+-.tc-shell button.tc-danger:not(:disabled){border-color:var(--tc-danger-line);color:var(--tc-loss)}
++.tc-shell button:not(:disabled,[aria-current],[aria-pressed=true]):hover{background:var(--tc-fill)}
++.tc-shell button.tc-primary:not(:disabled){background:var(--tc-accent);color:var(--tc-bg);border:0;font-weight:600}
++.tc-shell button.tc-primary{transition:none}
++.tc-shell button.tc-primary:hover:not(:disabled){background:var(--tc-accent-hover)}
++.tc-shell button.tc-danger:not(:disabled){border-color:var(--tc-danger-line);color:var(--tc-loss);font-weight:600}
+ .tc-shell button.tc-danger:hover:not(:disabled){background:var(--tc-danger-soft)}
+-.tc-shell button.tc-link{color:var(--tc-accent);border-color:var(--tc-accent-line)}
++.tc-shell button.tc-link{color:var(--tc-accent);border-color:var(--tc-accent)}
++.tc-shell button[aria-expanded=true]{color:var(--tc-accent);border-color:var(--tc-accent)}
+ .tc-rail{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px;border-right:1px solid var(--tc-line)}
+ .tc-rail>svg{margin-bottom:16px}
+-.tc-rail button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--tc-muted);font-size:11px;border:0;width:56px;height:52px;border-radius:10px}
++.tc-rail button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--tc-muted);font-size:11px;line-height:1;border:0;width:56px;height:52px;border-radius:10px}
+ .tc-rail button:last-child{margin-top:auto}
+-.tc-rail button:hover,.tc-preferences button:hover{background:var(--tc-fill)}
+-.tc-rail button[aria-current],.tc-preferences button[aria-pressed=true]{color:var(--tc-accent);background:var(--tc-accent-soft);font-weight:600}
++.tc-rail button:not([aria-current]):hover,.tc-preferences aside button:not([aria-pressed=true]):hover{background:var(--tc-fill)}
++.tc-rail button[aria-current],.tc-preferences aside button[aria-pressed=true]{color:var(--tc-accent);background:var(--tc-accent-soft);font-weight:600}
+ .tc-screen{display:flex;flex-direction:column;min-width:0;min-height:0}
+ .tc-heading{display:flex;align-items:center;padding:0 24px;gap:12px;flex:0 0 var(--tc-top);border-bottom:1px solid var(--tc-line)}
+-.tc-tag{width:fit-content;display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 9px;border-radius:5px;color:var(--tc-sim-text);background:var(--tc-fill)}
+-.tc-tag.test{color:var(--tc-accent);background:var(--tc-accent-soft);border:1px solid var(--tc-accent-line)}
+-.tc-tag.live{background:var(--tc-live);color:var(--tc-bg)}
++.tc-tag{width:fit-content;display:inline-flex;align-items:center;height:24px;font-size:12px;font-weight:600;padding:0 9px;border-radius:6px;border:1px solid var(--tc-border);color:var(--tc-sim-text);background:var(--tc-fill)}
++.tc-tag.test{color:var(--tc-accent);background:var(--tc-accent-soft);border-color:var(--tc-accent-line)}
++.tc-tag.live{border-color:var(--tc-live);background:var(--tc-live);color:var(--tc-bg)}
+ .tc-offline{background:var(--tc-bar);color:var(--tc-bar-text);padding:10px 24px}
+ .tc-stage{position:relative;flex:1;min-height:0}
+ .tc-agent,.tc-main{position:absolute;inset:0}
+ .tc-agent[aria-hidden=true]{visibility:hidden;pointer-events:none}
+ .tc-main{overflow:auto;padding:24px var(--tc-pad) 36px}
+-.tc-main>*{max-width:1180px}
+-.tc-main:has(.tc-links)>*{max-width:1120px}
++.tc-main>*{max-width:1184px}
++.tc-main:has(.tc-links)>*{max-width:1124px}
+ .tc-toolbar,.tc-tools,.tc-segments,.tc-identity,.tc-dialog-heading,.tc-dialog footer,.tc-manage{display:flex;align-items:center;gap:10px}
+-.tc-toolbar{margin-bottom:22px;flex-wrap:wrap}
++.tc-toolbar{margin-bottom:24px;flex-wrap:wrap}
+ .tc-tools{margin-left:auto}
+-.tc-segments{padding:4px;background:var(--tc-fill);border-radius:10px;gap:2px;flex-wrap:wrap}
+-.tc-segments button{border:0;height:32px;border-radius:7px;background:var(--tc-fill);color:var(--tc-muted);padding:0 13px}
+-.tc-segments [aria-pressed=true]{background:var(--tc-bg);color:var(--tc-text);font-weight:600}
++.tc-segments{padding:3px;background:var(--tc-fill);border-radius:10px;gap:0;flex-wrap:wrap}
++.tc-segments button{border:0;height:32px;border-radius:7px;background:var(--tc-fill);color:var(--tc-muted);padding:0 14px}
++.tc-segments [aria-pressed=true],.tc-segments [aria-pressed=true]:not(:disabled):hover{background:var(--tc-bg);color:var(--tc-text);font-weight:600}
+ .tc-empty,#agent-loading:not([hidden]){display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center}
+ .tc-empty{padding:44px 20px}
+ .tc-empty p,#agent-loading p{color:var(--tc-muted)}
+@@ -95,63 +98,99 @@ body,h1,h2,h3,p,ol{margin:0}
+ #agent-loading h2{font-size:20px}
+ #agent-loading summary{cursor:pointer}
+ #agent-loading details{max-width:560px;overflow-wrap:anywhere}
+-#spinner{width:180px;height:3px;background:var(--tc-line);border-left:64px solid var(--tc-accent)}
++#spinner{width:180px;height:3px;border-radius:2px;background:var(--tc-line);overflow:hidden}
++#spinner::before{content:'';display:block;width:64px;height:100%;border-radius:2px;background:var(--tc-accent);animation:tc-slide 1.4s ease-in-out infinite alternate}
++@keyframes tc-slide{to{transform:translateX(116px)}}
+ .tc-table-wrap{overflow:auto;max-width:100%;padding-block:2px}
+ .tc-shell table{width:100%;border-spacing:0;white-space:nowrap}
+ .tc-shell th,.tc-shell td{padding:13px 12px;text-align:left;border-bottom:1px solid var(--tc-line-soft)}
++.tc-shell tbody tr:last-child td{border-bottom:0}
+ .tc-shell th{font-size:12px;font-weight:400;color:var(--tc-muted);padding-block:10px;border-color:var(--tc-line)}
+-.tc-shell :is(.num,time,.tc-buckets span,.tc-summary strong){text-align:right;font-family:var(--tc-mono);font-variant-numeric:tabular-nums}
++.tc-shell :is(.num,.mono,time,.tc-summary strong){font-family:var(--tc-mono);font-variant-numeric:tabular-nums}
++.tc-ledger .num{text-align:right}
+ .tc-shell th.num{font-family:var(--tc-body)}
+-.tc-links button{height:32px;padding-inline:13px}
++.tc-links{table-layout:fixed;min-width:760px}
++.tc-links th:nth-child(1){width:36%}
++.tc-links th:nth-child(2){width:34%}
++.tc-links th:nth-child(3){width:18%}
++.tc-links button{height:34px;padding-inline:12px}
++.tc-links tr:not(.tc-selected) .tc-wrong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
++.tc-shell .tc-wrong{color:var(--tc-danger-text)}
+ .tc-links :is(td,th):last-child{text-align:right}
+-.tc-links p,.tc-manage p,.tc-preferences p,.tc-summary p{margin-top:4px;font-size:12px;color:var(--tc-muted)}
++.tc-links p,.tc-preferences p{font-size:12px;color:var(--tc-muted)}
+ .tc-links :is(p,strong),.tc-manage h2,.tc-dialog{white-space:normal;overflow-wrap:anywhere}
+-.tc-identity b{display:grid;place-items:center;background:var(--tc-bg);border:1px solid var(--tc-border);border-radius:10px;width:40px;height:40px;font:600 13px var(--tc-mono);flex:none}
++.tc-identity b{display:grid;place-items:center;background:var(--tc-bg);border:1px solid var(--tc-border);border-radius:10px;width:40px;height:40px;font:600 14px var(--tc-mono);flex:none}
++.tc-identity{gap:14px}
+ .tc-identity .tc-missing{border-style:dashed;color:var(--tc-muted)}
+-.tc-identity strong{font-size:14px}
+-.tc-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--tc-tick);margin-right:7px}
++.tc-identity strong{font-size:15px;line-height:1.5}
++.tc-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--tc-tick);margin-right:7px}
+ .tc-dot.connected{background:var(--tc-ok-dot)}
+ .tc-dot.degraded{background:var(--tc-warn-dot)}
+ .tc-dot.invalid,.tc-dot.permission_mismatch{background:var(--tc-danger)}
+-.tc-manage,.tc-selected{background:var(--tc-fill-selected)}
+-.tc-manage{margin-top:18px;border-radius:14px;border:1px solid var(--tc-accent-line);padding:20px;justify-content:space-between}
+-.tc-manage h2{font-size:16px}
+-.tc-summary{display:flex;gap:64px;flex-wrap:wrap;margin-top:18px}
+-.tc-summary strong{display:inline-block;font-size:40px;margin-right:20px;letter-spacing:-1.2px}
+-.tc-summary small{font:500 13px var(--tc-mono);letter-spacing:normal}
+-.tc-buckets,.tc-main details{color:var(--tc-muted);font-size:12px;margin-top:10px}
+-.tc-buckets span{color:var(--tc-text);margin-right:16px}
++.tc-manage{background:var(--tc-fill-selected);margin-top:24px;border-radius:12px;border:1px solid var(--tc-accent-line);padding:20px;flex-direction:column;align-items:stretch;gap:14px}
++.tc-manage h2{font-size:15px}
++.tc-manage>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px}
++.tc-manage h3{font-size:13px}
++.tc-manage p{margin-top:4px;color:var(--tc-muted)}
++.tc-manage button{height:36px;padding-inline:14px;margin-top:10px}
++.tc-summary{display:flex;gap:24px 72px;flex-wrap:wrap}
++.tc-summary p{color:var(--tc-muted)}
++.tc-summary strong{display:block;font-size:40px;line-height:1.2;font-weight:500;letter-spacing:-.03em}
++.tc-summary strong+p{font-size:12px}
++.tc-shell .tc-summary small{font:500 15px var(--tc-mono);letter-spacing:normal}
++.tc-more{margin-top:20px;color:var(--tc-muted);font-size:12px}
++.tc-more p{margin-top:6px}
++.tc-more .num{color:var(--tc-text);margin-right:16px}
+ .tc-shell summary{color:var(--tc-accent);cursor:pointer;width:fit-content}
+ .tc-ledger{margin-top:28px}
+-.tc-ledger h2{font-size:16px;margin-bottom:6px}
+-.tc-ledger td:first-child{font:600 13px var(--tc-mono)}
++.tc-ledger h2{font-size:15px;margin-bottom:4px}
++.tc-shell .tc-ledger h2 small{font:400 15px var(--tc-mono);margin-left:4px}
++.tc-ledger td:first-child{font-weight:600}
+ .tc-table-empty{padding:18px 12px}
+ .tc-notes{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:24px;border-top:1px solid var(--tc-line-soft);padding-top:16px}
+ .gain{color:var(--tc-gain)}
+ .loss{color:var(--tc-loss)}
+-.tc-preferences{display:grid;grid-template-columns:150px minmax(0,700px);gap:36px}
+-.tc-preferences aside button{height:36px;width:100%;text-align:left;border:0}
++.tc-preferences{display:grid;grid-template-columns:150px minmax(0,700px);gap:48px}
++.tc-preferences aside button{height:36px;padding:0 12px;width:100%;text-align:left;border:0;color:var(--tc-muted)}
+ .tc-preferences section{margin-bottom:32px}
+-.tc-preferences section div{padding:18px 0;border-bottom:1px solid var(--tc-line)}
++.tc-preferences section div{padding:14px 0;border-bottom:1px solid var(--tc-line-soft)}
++.tc-preferences h3{font-size:13px;font-weight:400;line-height:1.5}
+ .tc-preferences section button{height:36px;float:right}
+-.tc-overlay{position:fixed;inset:0;background:var(--tc-overlay);display:grid;place-items:center;z-index:2;padding:24px}
+-.tc-dialog{display:flex;flex-direction:column;width:min(560px,100%);max-height:calc(100vh - 48px);background:var(--tc-bg);border:1px solid var(--tc-border);border-radius:14px;padding:24px 28px;gap:18px}
++.tc-overlay{position:fixed;inset:var(--tc-top) 0 0 var(--tc-nav);background:var(--tc-overlay);display:grid;place-items:center;z-index:2;padding:24px}
++.tc-dialog{display:flex;flex-direction:column;width:min(560px,100%);max-height:calc(100vh - var(--tc-top) - 48px);background:var(--tc-bg);border:1px solid var(--tc-border);border-radius:14px;padding:28px;gap:22px}
++.tc-dialog h2{font-size:20px}
+ .tc-dialog-heading{justify-content:space-between}
+-.tc-dialog-heading button{border:0;width:32px;height:32px;padding:0;color:var(--tc-muted);font-size:20px}
+-.tc-dialog ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;gap:5px;padding:0;font-size:12px;color:var(--tc-muted)}
+-.tc-dialog li{border-top:3px solid var(--tc-line);padding-top:7px}
+-.tc-dialog .tc-progress{border-color:var(--tc-accent)}
++.tc-dialog-heading button{border:0;display:grid;place-items:center;width:36px;height:36px;border-radius:8px;padding:0;color:var(--tc-muted)}
++.tc-dialog ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;gap:8px;padding:0;font-size:12px;color:var(--tc-muted)}
++.tc-dialog ol li::before{content:'';display:block;height:3px;border-radius:2px;background:var(--tc-border);margin-bottom:6px}
++.tc-dialog ol .tc-progress::before{background:var(--tc-accent)}
++.tc-dialog .tc-done{color:var(--tc-accent)}
+ .tc-dialog [aria-current]{font-weight:600;color:var(--tc-text)}
+ .tc-dialog-body{overflow-y:auto;min-height:0;margin:-5px;padding:5px}
+-.tc-dialog-body>*+*{margin-top:15px}
+-.tc-dialog-body>button{height:36px}
++.tc-dialog-body>*+*{margin-top:12px}
++.tc-dialog-body>button{display:inline-flex;align-items:center;gap:8px;padding:0 14px}
++.tc-dialog .tc-lead{font-size:14px}
++.tc-lead strong{font-weight:600}
++.tc-perms{list-style:none;padding:0;border:1px solid var(--tc-line);border-radius:10px}
++.tc-perms li{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--tc-line-soft)}
++.tc-perms li:last-child{border-bottom:0}
++.tc-perms .tc-muted{font-size:13px}
++.tc-kv div{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--tc-line-soft)}
++.tc-kv dt{width:84px;color:var(--tc-muted)}
++.tc-kv dd{margin:0}
++.tc-perms b{line-height:1.5}
++.tc-dialog-body>:is(ul,dl){margin-bottom:0}
++.tc-dialog-body>:is(ul,dl):first-child{margin-top:0}
++.tc-warn{color:var(--tc-warn-text)}
+ .tc-pair{display:flex;gap:16px}
+-.tc-dialog label{display:block;flex:1;font-size:12px}
+-.tc-dialog label :is(input,select){display:block;width:100%;margin-top:6px;font-size:13px}
+-.tc-dialog footer{justify-content:flex-end;border-top:1px solid var(--tc-line);padding-top:16px}
+-.tc-dialog footer button:first-child:not(:nth-last-child(2)){margin-right:auto}
+-.tc-warning,.tc-shell .tc-error{padding:12px 16px;border-radius:10px;overflow-wrap:anywhere}
++.tc-dialog label{display:block;flex:1;font-size:12px;color:var(--tc-muted)}
++.tc-dialog label :is(input,select){display:block;width:100%;margin-top:6px;font-size:13px;color:var(--tc-text)}
++.tc-dialog footer{justify-content:flex-end}
++.tc-dialog footer span{flex:1}
++.tc-dialog footer button{height:44px;padding:0 18px}
++.tc-dialog footer .tc-primary{padding:0 22px}
++.tc-warning,.tc-shell .tc-error{padding:12px 14px;border-radius:10px;overflow-wrap:anywhere}
+ .tc-warning{background:var(--tc-warn-soft);color:var(--tc-warn-text)}
+ .tc-shell .tc-error{background:var(--tc-danger-soft);color:var(--tc-danger-text)}
+ .tc-skeleton div{height:40px;margin:12px 0;background:var(--tc-fill);border-radius:9px}
+-@media(prefers-reduced-motion:reduce){.tc-shell button{transition:none}}
++@media(prefers-reduced-motion:reduce){.tc-shell button{transition:none}#spinner::before{animation:none}}
