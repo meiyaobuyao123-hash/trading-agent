@@ -1,5 +1,34 @@
 # 第 1A 步进度与验收报告
 
+## 任务 1.5 构建中断
+
+用户批准的[补充方案 V1.0](../specs/币安行情与Harness升级_方案和开发指令_V1.0_20261224.md)已按原文核对并归档到 `540cea632f318348fee157c33876961d57c0dadf`。下方 Safari 预检为历史记录。后续 Chrome 自动验收，Safari 交用户手动验收，无需修改系统权限。
+
+**构建失败，尚未启动新版 App。** 升级改动仅在客户端工作树，未提交。DeepSeek 分支仍为 `b0394e13f7ea1a399fff96c287c34c48d49412dc`，共享层仍为 `8a892d19dee641d7fbbb53a309e7bc81bf7144bb`。产品工作树 `git diff --stat` 统计 14 个文件，新增 4,612 行，删除 4,004 行，另有未跟踪的产品补丁。已在 dist/0.2.1 保留旧 App，原 DMG 为 844,323,745 字节。没有新包可比较。
+
+### 新发现的依赖问题
+
+`bash scripts/build-mac.sh` 在 desktop 根目录第一条 `npm ci` 退出 1，报错 `EUSAGE` 和 `Missing: bufferutil@4.1.0 from lock file`。新随包 npm 为 11.21.3，旧版为 11.6.2。desktop/package-lock.json 和 desktop/trading-runtime/package-lock.json 的 CCXT 4.5.93 都声明该精确版本的可选依赖。两份锁均未收录它，既有安装也没有该模块。两份锁的依赖记录与 HEAD 一致。第二处只做静态核对，构建未执行到该处。
+
+这涉及账户依赖树及原生模块，超出单纯测试改动。待用户决定是否允许只补齐两份锁中缺失的可选依赖及必要的最小传递依赖，保持现有版本和共享层提交不变。未绕过锁校验，未更换版本。
+
+### 核对结果
+
+- 升级-1～4、16。arm64 包与 [Node 官方校验清单](https://nodejs.org/dist/v24.24.0/SHASUMS256.txt) 相符，`node -v` 输出 `v24.24.0`。核对官方 npm 元数据及 `@deepseek-ai/dsh@0.3.0-rc.4` 完整性。已修改客户端入口的事件收集及唯一入口检查，Rust 地址检查未改。0.2.2 仅为源码版本。
+- 升级-5～12。全新隔离目录执行 `--profile web --dump-config` 及产品 `--patch` 对照。旧配置 202 个顶层项，新配置 232 个，加入产品预设后 233 个。以下仅为合并配置证据，运行时行为与升级防回归测试待验收。
+- 默认预设为 trading。以下各项均核对为 disabled，ui-cua 和 session-log-deepseek 同时为 enabled false。`preset-standard`、`preset-ptc`、`preset-minimal`、`preset-cordis`、`preset-chat`、`ui-cua`、`cua-runtime`、`mcp-manager`、`mcp-account`、`ui-connector-account`、`remote-connection`、`device-hub`、`ui-device-info`、`creation-recommendations`、`client-ui-creation-recommendations`、`plugin-recommendations`、`client-ui-plugin-recommendations`、`action-cards`、`client-ui-action-cards`、`deepseek-chat-import`、`session-log-deepseek`、`ui-settings-session-log`、`session-telemetry-otel`、`desktop-product-telemetry`、`product-analytics`。
+- 升级-13～15。沙箱、权限和正式目录未修改。包内观察名单调整尚未验收。验收助手留在任务 4。
+
+### 组件差异
+
+按两个 Web 配置的顶层标识比较，新增 36 项。未声明停用的 33 项为 `action-cards`、`authentication-token`、`cli-account`、`client-ui-action-cards`、`client-ui-creation-recommendations`、`client-ui-plugin-recommendations`、`creation-recommendations`、`cua-runtime`、`deepseek-auth`、`deepseek-chat-import`、`device-hub`、`mcp-account`、`plugin-recommendations`、`preset-chat`、`remote-connection`、`script-realm`、`script-realm-iframe`、`session-data-persisted`、`shared-texture`、`tool-registry-native`、`ui-connector-account`、`ui-device-info`、`ui-directory-picker-browse`、`ui-directory-picker-native`、`ui-dockkit`、`ui-primitives`、`ui-react`、`ui-responsive`、`ui-session-panel`、`ui-session-status`、`ui-slots`、`upstream-skills`、`working-directory-context`。ui-cua 在 macOS 和 Windows 默认启用，tool-registry-ptc 和 tool-session-control 默认停用。配置中有条目不保证实际加载。
+
+移除的 6 项为 `cordis-inspect-providers`、`tool-executor-native`、`tool-executor-ptc`、`tool-working-directory`、`ui-settings-plugin-inventory`、`ui-settings-plugins`。
+
+### 尚未执行
+
+新版完整隔离、macOS 替身模型工具清单、MCP 反例、界面入口、合成会话与凭据往返、遥测拦截、退出回收均未执行。任务 1.6 的四个币安请求均未发出，无状态码、JSON 或用时结果。任务 2～4 未继续，0.3.0 七项及 Safari 检查均待用户验收。当前无须安装或回退，0.2.0 保留。下面的通过记录仅属于升级前的任务 1。
+
 依据为[功能与策略规格 V1.1 和开发计划 V1.2](../specs/README.md)。沿用既有备份及 0.2.0，0.2.1 仅作内部对照。未改变旧 3080 部署。验收完成前不发布。
 
 ## 任务 1 收尾的用户决定与证据
