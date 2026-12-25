@@ -1,5 +1,7 @@
 # Trading Agent 整体方案
 
+DeepSeek 客户端现名 **MoneyAgent**，仓库、目录和应用标识保留原值。任务 1.7 的[界面报告](docs/reports/step-1.7-ui.md)和 1.8 的[改名报告](docs/reports/step-1.8-brand.md)分别记录验收范围与用户检查项。原有独立网页版未改名。
+
 DeepSeek 当前按[规格 V1.1、计划 V1.2 和升级补充方案 V1.0](docs/specs/README.md)执行。第 1A 步先验证客户端独立运行时升级，再做网页入口和 Hyperliquid 永续行情。币安仅做公开连通测试，集成留到第 1B 步。
 
 本仓库只保存整体目标、跨产品方案、路线图和协作规则，不再保存产品实现代码。目标是做出真正好用的交易 Agent；DeepSeek 与 Claude 是两个独立产品，可以分别使用，也可以在未来组合。对比只是手段，不是目的。

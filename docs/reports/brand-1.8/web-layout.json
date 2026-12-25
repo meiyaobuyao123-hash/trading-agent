@@ -1,0 +1,28 @@
+{
+  "external": 0,
+  "consoleErrors": 0,
+  "exceptions": 0,
+  "layout": {
+    "toggle": [
+      244,
+      22,
+      28,
+      28
+    ],
+    "list": [
+      4,
+      268,
+      274,
+      82
+    ],
+    "input": [
+      456.34375,
+      382,
+      724.3125,
+      52
+    ],
+    "headlineHeight": 32
+  },
+  "english": "en",
+  "chinese": "zh-money"
+}
