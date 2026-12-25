@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资产页</title>
+<style>
+@font-face{font-family:'Geist';src:url(../fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+body{margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.m{font-family:'Geist Mono',Menlo,monospace}
+.g{color:#566072}
+.p1,.p2,.p3,.pl{height:40px;padding:0 16px;border-radius:9px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+.p1{border:0;background:#1A56F0;color:#FFFFFF;font-weight:600}
+.p2{border:1px solid #D0D7E2;background:#FFFFFF;color:#0B1220}
+.p3{border:1px solid #E9B9B7;background:#FFFFFF;color:#B42825;font-weight:600}
+.pl{border:0;background:#C2410C;color:#FFFFFF;font-weight:600}
+.off{border:0;background:#E6EAF0;color:#566072;font-weight:600;cursor:default}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th{padding:10px 12px;text-align:left;font-weight:400;font-size:12px;color:#566072;border-bottom:1px solid #E6EAF0;white-space:nowrap}
+.t td{padding:13px 12px;border-bottom:1px solid #EFF2F6;white-space:nowrap;vertical-align:middle}
+.t tbody th{padding:13px 12px;border-bottom:1px solid #EFF2F6;color:#0B1220;font-size:13px;font-weight:600}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.r{text-align:right!important}
+.kv{min-height:34px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #EFF2F6}
+.card{box-sizing:border-box;border:1px solid #D9DFE8;border-radius:12px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.cell{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cap{font-size:13px;font-weight:600}
+body{margin:0}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; display: flex; background: #FFFFFF; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 13px; line-height: 1.5">
+
+
+<nav aria-label="主导航" style="width: 72px; height: 100%; min-height: 900px; box-sizing: border-box; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px; background: #FFFFFF; border-right: 1px solid #E6EAF0; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif">
+<svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="交易 Agent" style="margin: 0 0 16px"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path><path d="M25 15l-5 3 5 3z" fill="#4D82FF" transform="translate(0 -3)"></path></svg>
+
+<a href="01_Agent_草稿待确认.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zM7.5 9h.01M10 9h.01M12.5 9h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">Agent</span></a>
+
+<a href="03_策略.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14M7 3.5v3M13 8.5v3M9 13.5v3"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">策略</span></a>
+
+<a href="07_记录_事件.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h7l3 3v11H5zM8 9h4M8 12.5h4"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">记录</span></a>
+
+<a href="10_交易所.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12l-3-3M16 13H4l3 3"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">交易所</span></a>
+
+<a href="13_资产.html" aria-current="page" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: #EAF0FF; color: #1A56F0"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h13v9h-13zM3.5 6.5l9-3v3M13 11h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 600">资产</span></a>
+
+<div style="flex: 1"></div>
+<a href="14_设置.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7M14 6h3M3 14h3M10 14h7"></path><circle cx="12" cy="6" r="2"></circle><circle cx="8" cy="14" r="2"></circle></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">设置</span></a>
+</nav>
+
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+
+
+<header style="min-height: 56px; box-sizing: border-box; padding: 8px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border-bottom: 1px solid #E6EAF0; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif">
+<strong style="font-size: 16px; font-weight: 600">资产</strong>
+<span style="height: 24px; box-sizing: border-box; padding: 0 9px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; background: #C2410C; color: #FFFFFF; border: 1px solid #C2410C">实盘</span>
+<span style="font-size: 12px; color: #566072">使用真实资金</span>
+<div style="flex: 1"></div>
+<span style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #566072"><i aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #0C8A5B"></i>行情正常<span style="font-family: 'Geist Mono', Menlo, monospace; color: #0B1220">0.4s</span></span>
+<span aria-hidden="true" style="width: 1px; height: 16px; background: #E6EAF0"></span>
+<span style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #566072">今日盈亏<span style="font-family: 'Geist Mono', Menlo, monospace; font-weight: 500; color: #0B1220">0.00</span></span>
+</header>
+
+<main style="flex: 1; min-width: 0; width: 100%; max-width: 1240px; box-sizing: border-box; padding: 24px 28px 40px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div role="group" aria-label="查看环境" style="display: flex; flex-wrap: wrap; padding: 3px; border-radius: 10px; background: #F3F5F8"><button type="button" aria-pressed="0" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; white-space: nowrap; background: transparent; color: #566072">测试网</button><button type="button" aria-pressed="1" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; white-space: nowrap; background: #FFFFFF; font-weight: 600; color: #0B1220">实盘</button></div><div role="group" aria-label="筛选账户" style="display: flex; flex-wrap: wrap; padding: 3px; border-radius: 10px; background: #F3F5F8"><button type="button" aria-pressed="1" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; white-space: nowrap; background: #FFFFFF; font-weight: 600; color: #0B1220">全部账户</button><button type="button" aria-pressed="0" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; white-space: nowrap; background: transparent; color: #566072">Hyperliquid 主账户</button><button type="button" aria-pressed="0" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; white-space: nowrap; background: transparent; color: #566072">币安现货</button></div><div style="flex: 1"></div><button type="button" class="p2">刷新</button></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 72px">
+<div><span class="g">估算总值</span><div class="m" style="font-size: 40px; line-height: 1.2; font-weight: 500; letter-spacing: -0.03em">1,675.84 <span class="g" style="font-size: 15px; letter-spacing: 0">USDT</span></div><span class="g" style="font-size: 12px">2 个账户里有 1 个能换算，不等于可提金额</span></div>
+<div><span class="g">没有换算的</span><div class="m" style="font-size: 40px; line-height: 1.2; font-weight: 500; letter-spacing: -0.03em">2,614.80 <span class="g" style="font-size: 15px; letter-spacing: 0">USDC</span></div><span class="g" style="font-size: 12px">Hyperliquid 没有 USDC 对 USDT 的行情，单独列出</span></div>
+</div>
+<section><h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 600">余额 <span class="m g" style="margin-left: 4px; font-weight: 400">3</span></h2><div style="overflow-x: auto"><table class="t" style="min-width: 820px"><thead><tr><th scope="col" style="width: 11%">币种</th><th scope="col" style="width: 21%">账户</th><th scope="col" class="r" style="width: 14%">总量</th><th scope="col" class="r" style="width: 14%">净额</th><th scope="col" class="r" style="width: 14%">可用</th><th scope="col" class="r" style="width: 14%">占用</th><th scope="col" class="r" style="width: 12%">负债</th></tr></thead><tbody>
+<tr><th scope="row">USDC</th><td>Hyperliquid 主账户</td><td class="r m">2,614.80</td><td class="r m">2,614.80</td><td class="r m">2,114.80</td><td class="r m">500.00</td><td class="r m">—</td></tr>
+<tr><th scope="row">USDT</th><td>币安现货</td><td class="r m">721.72</td><td class="r m">721.72</td><td class="r m">721.72</td><td class="r m">0.00</td><td class="r m">—</td></tr>
+<tr><th scope="row">BTC</th><td>币安现货</td><td class="r m">0.01000</td><td class="r m">0.01000</td><td class="r m">0.01000</td><td class="r m">0.00000</td><td class="r m">—</td></tr>
+</tbody></table></div></section>
+<section><h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 600">持仓 <span class="m g" style="margin-left: 4px; font-weight: 400">1</span></h2><div style="overflow-x: auto"><table class="t" style="min-width: 980px"><thead><tr><th scope="col" style="width: 10%">标的</th><th scope="col" style="width: 15%">账户</th><th scope="col" style="width: 6%">方向</th><th scope="col" class="r" style="width: 8%">数量</th><th scope="col" class="r" style="width: 6%">张数</th><th scope="col" class="r" style="width: 10%">入场价</th><th scope="col" class="r" style="width: 10%">标记价</th><th scope="col" class="r" style="width: 10%">强平价</th><th scope="col" style="width: 8%">保证金</th><th scope="col" class="r" style="width: 6%">杠杆</th><th scope="col" class="r" style="width: 11%">未实现盈亏</th></tr></thead><tbody>
+<tr><th scope="row">ETH 永续</th><td>Hyperliquid 主账户</td><td>多</td><td class="r m">0.5</td><td class="r m">—</td><td class="r m">2,980.0</td><td class="r m">3,000.0</td><td class="r m">2,020.4</td><td>逐仓</td><td class="r m">3x</td><td class="r m"><span style="color: #0A7A50">+10.00</span></td></tr>
+</tbody></table></div></section>
+<section><h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 600">普通挂单 <span class="m g" style="margin-left: 4px; font-weight: 400">2</span></h2><div style="overflow-x: auto"><table class="t" style="min-width: 960px"><thead><tr><th scope="col" style="width: 11%">标的</th><th scope="col" style="width: 17%">账户</th><th scope="col" style="width: 8%">方向</th><th scope="col" style="width: 8%">类型</th><th scope="col" class="r" style="width: 11%">价格</th><th scope="col" class="r" style="width: 10%">数量</th><th scope="col" class="r" style="width: 10%">剩余</th><th scope="col" style="width: 10%">状态</th><th scope="col" style="width: 15%">下单时间</th></tr></thead><tbody>
+<tr><th scope="row">ETH 永续</th><td>Hyperliquid 主账户</td><td>卖</td><td>限价</td><td class="r m">3,200.0</td><td class="r m">0.5</td><td class="r m">0.5</td><td>挂单中</td><td><span class="m">12-24 18:02</span></td></tr>
+<tr><th scope="row">BTC 永续</th><td>Hyperliquid 主账户</td><td>买</td><td>限价</td><td class="r m">90,000</td><td class="r m">0.01</td><td class="r m">0.01</td><td>挂单中</td><td><span class="m">12-24 11:47</span></td></tr>
+</tbody></table></div></section>
+<div style="border-top: 1px solid #E6EAF0; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 12px"><span class="g">Hyperliquid 数据截至 <span class="m">09:42:18</span></span><span class="g">币安数据截至 <span class="m">09:42:15</span></span><span class="g">挂单不含条件单和算法单，本页不能交易</span></div>
+</main>
+</div>
+</div>
+</body>
+</html>

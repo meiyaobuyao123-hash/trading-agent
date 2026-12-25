@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent，窄窗口</title>
+<style>
+@font-face{font-family:'Geist';src:url(../fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+body{margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.m{font-family:'Geist Mono',Menlo,monospace}
+.g{color:#566072}
+.p1,.p2,.p3,.pl{height:40px;padding:0 16px;border-radius:9px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+.p1{border:0;background:#1A56F0;color:#FFFFFF;font-weight:600}
+.p2{border:1px solid #D0D7E2;background:#FFFFFF;color:#0B1220}
+.p3{border:1px solid #E9B9B7;background:#FFFFFF;color:#B42825;font-weight:600}
+.pl{border:0;background:#C2410C;color:#FFFFFF;font-weight:600}
+.off{border:0;background:#E6EAF0;color:#566072;font-weight:600;cursor:default}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th{padding:10px 12px;text-align:left;font-weight:400;font-size:12px;color:#566072;border-bottom:1px solid #E6EAF0;white-space:nowrap}
+.t td{padding:13px 12px;border-bottom:1px solid #EFF2F6;white-space:nowrap;vertical-align:middle}
+.t tbody th{padding:13px 12px;border-bottom:1px solid #EFF2F6;color:#0B1220;font-size:13px;font-weight:600}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.r{text-align:right!important}
+.kv{min-height:34px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #EFF2F6}
+.card{box-sizing:border-box;border:1px solid #D9DFE8;border-radius:12px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.cell{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cap{font-size:13px;font-weight:600}
+body{margin:0}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; display: flex; background: #FFFFFF; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 13px; line-height: 1.5">
+
+
+<nav aria-label="主导航" style="width: 72px; height: 100%; min-height: 900px; box-sizing: border-box; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px; background: #FFFFFF; border-right: 1px solid #E6EAF0; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif">
+<svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="交易 Agent" style="margin: 0 0 16px"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path><path d="M25 15l-5 3 5 3z" fill="#4D82FF" transform="translate(0 -3)"></path></svg>
+
+<a href="01_Agent_草稿待确认.html" aria-current="page" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: #EAF0FF; color: #1A56F0"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zM7.5 9h.01M10 9h.01M12.5 9h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 600">Agent</span></a>
+
+<a href="03_策略.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14M7 3.5v3M13 8.5v3M9 13.5v3"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">策略</span></a>
+
+<a href="07_记录_事件.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h7l3 3v11H5zM8 9h4M8 12.5h4"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">记录</span></a>
+
+<a href="10_交易所.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12l-3-3M16 13H4l3 3"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">交易所</span></a>
+
+<a href="13_资产.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h13v9h-13zM3.5 6.5l9-3v3M13 11h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">资产</span></a>
+
+<div style="flex: 1"></div>
+<a href="14_设置.html" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7M14 6h3M3 14h3M10 14h7"></path><circle cx="12" cy="6" r="2"></circle><circle cx="8" cy="14" r="2"></circle></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">设置</span></a>
+</nav>
+
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+
+
+<header style="min-height: 56px; box-sizing: border-box; padding: 8px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border-bottom: 1px solid #E6EAF0; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif">
+<strong style="font-size: 16px; font-weight: 600">Agent</strong>
+<span style="height: 24px; box-sizing: border-box; padding: 0 9px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; background: #F3F5F8; color: #3D4757; border: 1px solid #D9DFE8">模拟盘</span>
+<span style="font-size: 12px; color: #566072">虚拟资金，不会真实成交</span>
+<div style="flex: 1"></div>
+<span style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #566072"><i aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #0C8A5B"></i>行情正常<span style="font-family: 'Geist Mono', Menlo, monospace; color: #0B1220">0.4s</span></span>
+<span aria-hidden="true" style="width: 1px; height: 16px; background: #E6EAF0"></span>
+<span style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #566072">今日盈亏<span style="font-family: 'Geist Mono', Menlo, monospace; font-weight: 500; color: #0A7A50">+12.46</span></span>
+</header>
+
+<section aria-label="策略折叠条" style="padding: 10px 20px; border-bottom: 1px solid #E6EAF0; display: flex; align-items: center; gap: 14px; background: #F5F8FF"><span style="padding: 2px 8px; border-radius: 5px; background: #1A56F0; color: #FFFFFF; font-size: 12px; font-weight: 600; white-space: nowrap">1 个待确认</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><strong style="font-weight: 600">BTC 网格</strong>　本金 <span class="m">1,000</span>　最坏亏损 <span class="m" style="color: #B42825">−43.37</span></span><button type="button" aria-expanded="false" class="p2" style="height: 36px">展开卡片</button></section>
+<div style="flex: 1; padding: 20px; box-sizing: border-box; display: flex"><div style="flex: 1; border: 1px dashed #C5CDDA; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background-image: radial-gradient(#DCE2EB 1px, transparent 1px); background-size: 20px 20px"><span style="padding: 6px 14px; background: #FFFFFF; font-size: 16px; font-weight: 600">DeepSeek 对话界面</span><span class="g" style="padding: 2px 10px; background: #FFFFFF">保持官方原样，不改动</span></div></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>启动、异常和空白状态</title>
+<style>
+@font-face{font-family:'Geist';src:url(../fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+body{margin:0}
+button{font:inherit;cursor:pointer}
+.m{font-family:'Geist Mono',Menlo,monospace}
+.cell{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cap{font-size:13px;font-weight:600}
+.box{flex:1;min-height:250px;box-sizing:border-box;border:1px solid #D9DFE8;border-radius:12px;background:#FFFFFF;overflow:hidden;display:flex;flex-direction:column}
+.mid{flex:1;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.p1{height:40px;padding:0 18px;border:0;border-radius:9px;background:#1A56F0;color:#FFFFFF;font-weight:600}
+.p2{height:40px;padding:0 16px;border:1px solid #D0D7E2;border-radius:9px;background:#FFFFFF;color:#0B1220}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(320%)}}
+@media (prefers-reduced-motion:reduce){.sweep{animation:none!important}}
+</style>
+</head>
+<body>
+<main style="min-height: 100vh; box-sizing: border-box; padding: 40px; background: #F3F5F8; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 13px; line-height: 1.5; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); grid-auto-rows: 1fr; gap: 32px 28px">
+
+<section class="cell"><span class="cap">启动中</span>
+<div class="box"><div class="mid">
+<strong style="font-size: 17px; font-weight: 600">正在启动</strong>
+<div aria-hidden="true" style="width: 180px; height: 3px; border-radius: 2px; background: #E6EAF0; overflow: hidden"><div class="sweep" style="width: 56px; height: 3px; border-radius: 2px; background: #1A56F0; animation: sweep 1.4s ease-in-out infinite"></div></div>
+<span style="color: #566072">正在核对上次的策略和挂单</span>
+</div></div></section>
+
+<section class="cell"><span class="cap">启动失败</span>
+<div class="box"><div class="mid">
+<strong style="font-size: 17px; font-weight: 600">Agent 没有启动成功</strong>
+<span style="max-width: 300px; color: #566072; text-wrap: pretty">聊天暂时不能用。策略服务正常，止损还在工作。</span>
+<div style="display: flex; gap: 8px"><button type="button" class="p1">重新启动</button><button type="button" class="p2">查看原因</button></div>
+</div></div></section>
+
+<section class="cell"><span class="cap">网页版打开时，客户端没在运行</span>
+<div class="box"><div class="mid">
+<strong style="font-size: 17px; font-weight: 600">服务已停止，请打开客户端</strong>
+<span style="max-width: 300px; color: #566072; text-wrap: pretty">策略已经暂停。永续的止损单在交易所，仍然有效；现货没有止损保护。</span>
+<button type="button" class="p2">重新连接</button>
+</div></div></section>
+
+<section class="cell"><span class="cap">行情中断</span>
+<div class="box">
+<div style="padding: 12px 18px; display: flex; align-items: center; gap: 12px; background: #FFF3D6; color: #6B4300"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M8 2.2l6.2 11H1.8zM8 6.6v3M8 11.6v.1"></path></svg><span style="flex: 1"><strong style="font-weight: 600">行情中断，已停止开新仓</strong><br>正在重连，数据停在 <span class="m">09:41:06</span></span></div>
+<div style="flex: 1; padding: 20px 18px; display: flex; flex-direction: column; justify-content: center; gap: 14px">
+<div style="display: flex; align-items: baseline; justify-content: space-between"><strong style="font-size: 15px; font-weight: 600">BTC 网格</strong><span class="m" style="font-size: 20px; color: #566072">95,412</span></div>
+<span style="color: #566072">价格已经过期，所以显示为灰色。恢复后先核对挂单，再继续运行。</span>
+</div></div></section>
+
+<section class="cell"><span class="cap">需要你处理</span>
+<div class="box">
+<div style="padding: 12px 18px; display: flex; align-items: center; gap: 12px; background: #C8322F; color: #FFFFFF"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="8" cy="8" r="6.2"></circle><path d="M8 4.8v3.8M8 11.1v.1"></path></svg><strong style="flex: 1; font-weight: 600">1 个策略需要你处理</strong></div>
+<div style="flex: 1; padding: 20px 18px; display: flex; flex-direction: column; justify-content: center; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px; font-weight: 600">ETH 补仓，持仓对不上</strong><span style="color: #566072">本地记录 <span class="m">0.0337</span> ETH，交易所是 <span class="m">0.0171</span> ETH。没有自动买卖。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" class="p1">以交易所为准</button><button type="button" class="p2">查看差异</button></div>
+</div></div></section>
+
+<section class="cell"><span class="cap">还没有策略</span>
+<div class="box"><div class="mid">
+<div aria-hidden="true" style="width: 180px; height: 22px; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid #D0D7E2"><i style="width: 2px; height: 18px; background: #C5CEDB"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 18px; background: #1A56F0"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 10px; background: #C5CEDB"></i><i style="width: 2px; height: 18px; background: #C5CEDB"></i></div>
+<strong style="font-size: 17px; font-weight: 600">还没有策略</strong>
+<span style="max-width: 300px; color: #566072; text-wrap: pretty">在聊天里说一句就行，比如“BTC 在 9 万到 10.5 万之间做网格，用 1000”。</span>
+<button type="button" class="p1">去聊天</button>
+</div></div></section>
+<section class="cell"><span class="cap">网页版没有登录</span>
+<div class="box"><div class="mid">
+<strong style="font-size: 17px; font-weight: 600">请从客户端打开网页版</strong>
+<span style="max-width: 300px; color: #566072; text-wrap: pretty">在客户端菜单里点“在浏览器中打开”。客户端重启后，需要再点一次。</span>
+</div></div></section>
+
+<section class="cell"><span class="cap">AI 暂时不可用</span>
+<div class="box">
+<div style="padding: 12px 18px; background: #FFF3D6; color: #6B4300"><strong style="font-weight: 600">AI 暂时不可用，策略不受影响</strong></div>
+<div style="flex: 1; padding: 20px 18px; display: flex; flex-direction: column; justify-content: center; gap: 12px"><span>正在运行的 <span class="m">2</span> 个策略照常执行。</span><span style="color: #566072">现在不能聊天，也不能新建策略。暂停和停止仍然可以点。</span></div></div></section>
+
+<section class="cell"><span class="cap">应用内通知</span>
+<div class="box" style="background: #F3F5F8"><div style="padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div role="status" style="padding: 13px 14px; border: 1px solid #C8322F; border-radius: 10px; background: #FFFFFF; display: flex; gap: 12px"><i aria-hidden="true" style="width: 8px; height: 8px; margin-top: 6px; flex-shrink: 0; border-radius: 50%; background: #C8322F"></i><div style="flex: 1"><strong style="font-weight: 600">DOGE 网格止损没有挂上</strong><br><span style="color: #566072">已按市价平仓并停止，不用你处理。</span></div><span style="color: #1A56F0">查看</span></div>
+<div role="status" style="padding: 13px 14px; border: 1px solid #D9DFE8; border-radius: 10px; background: #FFFFFF; display: flex; gap: 12px"><i aria-hidden="true" style="width: 8px; height: 8px; margin-top: 6px; flex-shrink: 0; border-radius: 50%; background: #1A56F0"></i><div style="flex: 1"><strong style="font-weight: 600">BTC 跌到 90,000</strong><br><span style="color: #566072">你设的盯盘提醒触发了，只提醒这一次。</span></div><span style="color: #1A56F0">查看</span></div>
+</div></div></section>
+</main>
+</body>
+</html>
