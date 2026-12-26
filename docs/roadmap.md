@@ -1,5 +1,11 @@
 # 整体路线图
 
+## MoneyAgent 0.3.1 · 第 1A 步审查修正
+
+[审查原文](specs/0.3.0审查与安装_V1.0_20261225.md) · [测试及一次性安装记录](reports/step-0.3.1.md)
+
+行情工具采用本机时间偏移和百分数，币安概览并发上限为四，已有连接遇到六种模糊认证错误时保留并可恢复。交易会话只继承七个指定工具，宿主外链兼容域名解析出的代理虚拟地址。两端仍共用同一套界面和服务。旧网页部署、Claude、实盘与第 1B 步均不在本轮范围内。
+
 ## MoneyAgent 0.3.0 · 第 1A 步交 Claude 审查
 
 - [本轮指令与优先级](specs/README.md)覆盖下方早期安排。[双入口与总回归报告](reports/step-1a-final.md) · [测试清单](specs/测试清单_V1.0_20261225.md) · [缺陷和复现](reports/bug-list.md) · [架构决定](decisions/0010-moneyagent-local-browser-and-market.md)
