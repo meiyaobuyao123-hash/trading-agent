@@ -26,6 +26,10 @@
 
 - 共享层 bc3352e43170cb9f14976abd6c573cf411d58e53
 - 客户端 dba54f219fc0ef22385e4e950248f3cb2d250b87
-- 整体仓库的报告提交可在本文的新增记录中核对，最终三仓完整编号汇总见 0.9.0 总结。
+- 整体仓库本阶段首次报告提交 f145643cb2bd147bba80c932f7fe734a0bdd028b。本行由末次汇总补录。
 - 安装包 deepseek-agent/desktop/dist/MoneyAgent_0.5.0_aarch64.dmg（484858771 字节）
 - SHA-256 cbb18d78ec03dca4e3a7f62c7df8896e6a3f61a6e77c543261ca6f084f86439f
+
+## 汇总时补核
+
+界面入口覆盖率按 index.tsx 和 format.ts 合计，行 98.10%、分支 87.19%。

@@ -30,7 +30,8 @@
 - `deepseek-agent/desktop/dist/MoneyAgent_0.4.1_aarch64.dmg`，469,671,614 字节，hdiutil 校验有效。
 - SHA-256 `7d170c3f295362f9f696a81ab9e20252fc6de05f14ac640edcc66f6501b3db67`。
 - 应用标识 com.wenruiwei.tradingagent.deepseek。账户助手 a0d022795ceb… 与对照逐字节相同，数据助手 bc563da8106a… 不变。
-- 核心 b73a34aace60d47d26a22b448e0420c8c0c6fe31，客户端 bd4ee9da46a567dfbc6d0e16b3cccb73766eacf4。整体仓库基线 2e5f05f，报告提交用 `git log -1 --format=%H -- docs/reports/step-0.4.1.md` 查询。
+- 核心 b73a34aace60d47d26a22b448e0420c8c0c6fe31，客户端 bd4ee9da46a567dfbc6d0e16b3cccb73766eacf4。整体仓库基线 2e5f05f。
+- 整体仓库本阶段首次报告提交 1ae753bf2d853e60cace885e1d471ecd7ceac02d。本行由末次汇总补录。
 
 
 ## 一次性安装结果
