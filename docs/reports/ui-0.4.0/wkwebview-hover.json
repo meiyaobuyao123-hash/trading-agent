@@ -1,0 +1,266 @@
+[
+  {
+    "attempt": 1,
+    "delivery": "AppKit postEvent",
+    "artifacts": "ui-review-run-ac3b4481fbc34888a134d5cdf7210c8e-incomplete",
+    "primary": [
+      {
+        "at": null,
+        "correct": false,
+        "count": 33,
+        "disabled": true,
+        "gap": 14,
+        "hover": true,
+        "initial": false,
+        "last": 352.99999999999636,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": false,
+        "count": 33,
+        "disabled": false,
+        "gap": 14,
+        "hover": true,
+        "initial": false,
+        "last": 353,
+        "min": 5.779882374401119
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 34,
+        "disabled": true,
+        "gap": 14,
+        "hover": false,
+        "initial": true,
+        "last": 361.99999999999636,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 33,
+        "disabled": false,
+        "gap": 13.999999999996362,
+        "hover": false,
+        "initial": true,
+        "last": 350,
+        "min": 5.779882374401119
+      }
+    ],
+    "keyboard": {
+      "responder": "wry::wkwebview::class::wry_web_view::WryWebView0.57.3",
+      "inside": true,
+      "active": true,
+      "keyWindow": true,
+      "focused": true,
+      "altKey": false
+    },
+    "draft": {
+      "w": 1776,
+      "h": 1168,
+      "x0": 258,
+      "x1": 1637,
+      "y0": 603,
+      "y1": 783,
+      "pixels": 10482,
+      "changed": 0,
+      "firstDiff": null,
+      "loads": [
+        2,
+        2,
+        2
+      ]
+    },
+    "style": "28 issues 0",
+    "contrast": {
+      "text": 5.066072488578338,
+      "input": 3.057992071326804,
+      "focus": 5.43679299541016
+    },
+    "cleanup": {
+      "appExited": true,
+      "harnessExited": true,
+      "brokerExited": true,
+      "portReleased": true,
+      "noKey": true
+    }
+  },
+  {
+    "attempt": 2,
+    "delivery": "AppKit postEvent",
+    "artifacts": "ui-review-run-c81d8984e38c42799943e3dda36836e1-incomplete",
+    "primary": [
+      {
+        "at": null,
+        "correct": false,
+        "count": 33,
+        "disabled": true,
+        "gap": 14,
+        "hover": true,
+        "initial": false,
+        "last": 353,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": false,
+        "count": 33,
+        "disabled": false,
+        "gap": 14,
+        "hover": true,
+        "initial": false,
+        "last": 354.99999999999636,
+        "min": 5.779882374401119
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 33,
+        "disabled": true,
+        "gap": 14,
+        "hover": false,
+        "initial": true,
+        "last": 353,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 33,
+        "disabled": false,
+        "gap": 14.000000000003638,
+        "hover": false,
+        "initial": true,
+        "last": 353,
+        "min": 5.779882374401119
+      }
+    ],
+    "keyboard": {
+      "responder": "wry::wkwebview::class::wry_web_view::WryWebView0.57.3",
+      "inside": true,
+      "active": true,
+      "keyWindow": true,
+      "focused": true,
+      "altKey": false
+    },
+    "draft": {
+      "w": 1776,
+      "h": 1168,
+      "x0": 258,
+      "x1": 1637,
+      "y0": 603,
+      "y1": 783,
+      "pixels": 10482,
+      "changed": 0,
+      "firstDiff": null,
+      "loads": [
+        2,
+        2,
+        2
+      ]
+    },
+    "style": "28 issues 0",
+    "contrast": {
+      "text": 5.066072488578338,
+      "input": 3.057992071326804,
+      "focus": 5.43679299541016
+    },
+    "cleanup": {
+      "appExited": true,
+      "harnessExited": true,
+      "brokerExited": true,
+      "portReleased": true,
+      "noKey": true
+    }
+  },
+  {
+    "attempt": 3,
+    "delivery": "isolated hit-checked WebView mouseMoved (reverted)",
+    "artifacts": "ui-review-run-7a4cc1a58d534b33a536239e5d5a4aba-incomplete",
+    "primary": [
+      {
+        "at": null,
+        "correct": false,
+        "count": 34,
+        "disabled": true,
+        "gap": 13.999999999996362,
+        "hover": true,
+        "initial": false,
+        "last": 360,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": false,
+        "count": 33,
+        "disabled": false,
+        "gap": 13,
+        "hover": true,
+        "initial": false,
+        "last": 353,
+        "min": 5.779882374401119
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 33,
+        "disabled": true,
+        "gap": 14,
+        "hover": false,
+        "initial": true,
+        "last": 355.99999999999636,
+        "min": 5.805685368637032
+      },
+      {
+        "at": null,
+        "correct": true,
+        "count": 33,
+        "disabled": false,
+        "gap": 14,
+        "hover": false,
+        "initial": true,
+        "last": 356,
+        "min": 5.779882374401119
+      }
+    ],
+    "keyboard": {
+      "responder": "wry::wkwebview::class::wry_web_view::WryWebView0.57.3",
+      "inside": true,
+      "active": true,
+      "keyWindow": true,
+      "focused": true,
+      "altKey": false
+    },
+    "draft": {
+      "w": 1776,
+      "h": 1168,
+      "x0": 258,
+      "x1": 1637,
+      "y0": 603,
+      "y1": 783,
+      "pixels": 10482,
+      "changed": 0,
+      "firstDiff": null,
+      "loads": [
+        2,
+        2,
+        2
+      ]
+    },
+    "style": "28 issues 0",
+    "contrast": {
+      "text": 5.066072488578338,
+      "input": 3.057992071326804,
+      "focus": 5.43679299541016
+    },
+    "cleanup": {
+      "appExited": true,
+      "harnessExited": true,
+      "brokerExited": true,
+      "portReleased": true,
+      "noKey": true
+    }
+  }
+]
