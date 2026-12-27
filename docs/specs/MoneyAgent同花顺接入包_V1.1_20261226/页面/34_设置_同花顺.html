@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设置页：同花顺</title>
+<style>
+@font-face{font-family:'Geist';src:url(../fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900}
+body{margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.m{font-family:'Geist Mono',Menlo,monospace}
+.g{color:#566072}
+.p1,.p2,.p3,.pl{height:40px;padding:0 16px;border-radius:9px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+.p1{border:0;background:#1A56F0;color:#FFFFFF;font-weight:600}
+.p2{border:1px solid #D0D7E2;background:#FFFFFF;color:#0B1220}
+.p3{border:1px solid #E9B9B7;background:#FFFFFF;color:#B42825;font-weight:600}
+.pl{border:0;background:#C2410C;color:#FFFFFF;font-weight:600}
+.off{border:0;background:#E6EAF0;color:#566072;font-weight:600;cursor:default}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th{padding:10px 12px;text-align:left;font-weight:400;font-size:12px;color:#566072;border-bottom:1px solid #E6EAF0;white-space:nowrap}
+.t td{padding:13px 12px;border-bottom:1px solid #EFF2F6;white-space:nowrap;vertical-align:middle}
+.t tbody th{padding:13px 12px;border-bottom:1px solid #EFF2F6;color:#0B1220;font-size:13px;font-weight:600}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.r{text-align:right!important}
+.kv{min-height:34px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #EFF2F6}
+.card{box-sizing:border-box;border:1px solid #D9DFE8;border-radius:12px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.cell{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cap{font-size:13px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-bottom:1px solid #EFF2F6}
+.f{width:120px;height:38px;box-sizing:border-box;padding:0 12px;border:1px solid #D0D7E2;border-radius:8px;background:#FFFFFF;color:#0B1220;text-align:right;font-family:'Geist Mono',Menlo,monospace}
+body{margin:0}
+</style>
+</head>
+<body><div style="min-height:760px;display:flex;background:#FFFFFF;color:#0B1220;font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif;font-size:13px;line-height:1.5"><nav aria-label="主导航" style="width: 72px; height: 100%; min-height: 760px; box-sizing: border-box; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px; background: #FFFFFF; border-right: 1px solid #E6EAF0; color: #0B1220; font-family: Geist, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif">
+<svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="交易 Agent" style="margin: 0 0 16px"><rect width="32" height="32" rx="8" fill="#0B1220"></rect><path d="M8 9h5M8 13h9M8 17h5M8 21h9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path><path d="M25 15l-5 3 5 3z" fill="#4D82FF" transform="translate(0 -3)"></path></svg>
+
+<a href="#" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zM7.5 9h.01M10 9h.01M12.5 9h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">Agent</span></a>
+
+<a href="#" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12l-3-3M16 13H4l3 3"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">交易所</span></a>
+
+<a href="#" aria-current="false" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: transparent; color: #566072"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h13v9h-13zM3.5 6.5l9-3v3M13 11h.01"></path></svg><span style="font-size: 11px; line-height: 1; font-weight: 400">资产</span></a>
+
+<div style="flex: 1"></div>
+<a href="#" aria-current="page" style="width: 56px; height: 52px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; background: #EAF0FF; color: #1A56F0"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7M14 6h3M3 14h3M10 14h7"></path><circle cx="12" cy="6" r="2"></circle><circle cx="8" cy="14" r="2"></circle></svg><span style="font-size: 11px; line-height: 1; font-weight: 600">设置</span></a>
+</nav>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column"><header style="min-height:56px;box-sizing:border-box;padding:8px 24px;display:flex;align-items:center;border-bottom:1px solid #E6EAF0"><strong style="font-size:16px;font-weight:600">设置</strong></header>
+<div style="flex:1;display:flex;padding:28px;gap:48px"><nav aria-label="设置分类" style="flex:0 1 148px;display:flex;flex-direction:column;gap:2px"><a href="#" style="height:36px;padding:0 12px;display:flex;align-items:center;border-radius:8px;text-decoration:none;background:#EAF0FF;color:#1A56F0;font-weight:600">数据源</a><a href="#" style="height:36px;padding:0 12px;display:flex;align-items:center;border-radius:8px;text-decoration:none;color:#3D4757">网页版</a><a href="#" style="height:36px;padding:0 12px;display:flex;align-items:center;border-radius:8px;text-decoration:none;color:#3D4757">刷新</a><a href="#" style="height:36px;padding:0 12px;display:flex;align-items:center;border-radius:8px;text-decoration:none;color:#3D4757">模型</a></nav><div style="flex:0 1 700px;display:flex;flex-direction:column;gap:36px"><section><h2 style="margin:0;font-size:18px;font-weight:600;line-height:1.4">数据源</h2><p class="g" style="margin:4px 0 0">Key 只保存在这台 Mac 的钥匙串里，不交给 AI。</p><div class="row"><div style="flex:1 1 300px;min-width:0"><div>同花顺</div><div class="g" style="font-size:12px">A 股、指数和 ETF 行情，只查询，不能下单<br><span style="color:#0A7A50">8 类数据都能查 · 12-27 11:20 检查</span></div></div><div style="display:flex;align-items:center;gap:14px"><span style="display:inline-flex;align-items:center;gap:7px;color:#0B1220"><i aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:#0C8A5B;flex:none"></i>正常</span><button type="button" class="p2" style="height:36px;padding:0 14px">更换 Key</button><button type="button" class="p2" style="height:36px;padding:0 14px">删除</button></div></div></section>
+<section><h2 style="margin:0;font-size:18px;font-weight:600;line-height:1.4">网页版</h2><div class="row"><div style="flex:1 1 300px;min-width:0"><div>在浏览器中打开</div><div class="g" style="font-size:12px">只能在这台 Mac 上访问，功能和客户端一样</div></div><div style="display:flex;align-items:center;gap:14px"><button type="button" class="p2" style="height:36px;padding:0 14px">打开</button></div></div></section>
+<section><h2 style="margin:0;font-size:18px;font-weight:600;line-height:1.4">刷新</h2><div class="row"><div style="flex:1 1 300px;min-width:0"><div>账户数据</div><div class="g" style="font-size:12px">断网时暂停，恢复后重新核对</div></div><div style="display:flex;align-items:center;gap:14px"><span class="g">前台 30 秒，后台 120 秒</span></div></div></section>
+<section><h2 style="margin:0;font-size:18px;font-weight:600;line-height:1.4">模型</h2><div class="row"><div style="flex:1 1 300px;min-width:0"><div>模型与 Agent</div><div class="g" style="font-size:12px">模型凭据与交易所凭据相互独立</div></div><div style="display:flex;align-items:center;gap:14px"><button type="button" class="p2" style="height:36px;padding:0 14px">去设置</button></div></div></section></div></div></div></div></body></html>
