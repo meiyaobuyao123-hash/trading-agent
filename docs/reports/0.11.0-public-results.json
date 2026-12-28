@@ -1,0 +1,7491 @@
+{
+  "description": "全量复核结果。现货品种表在这轮超时，下方清单从第 0 步快照推导，仅标示未核对的范围。不是逐个发起的失败请求。",
+  "summary": [
+    {
+      "name": "spot",
+      "symbol": "*",
+      "reason": "连接失败 28"
+    },
+    {
+      "name": "options",
+      "marks": 20,
+      "symbols": [
+        "BNB-270129-520-C",
+        "ETH-270924-1100-C",
+        "ETH-270326-5500-C",
+        "BNB-261229-460-P",
+        "BTC-270326-70000-P",
+        "ETH-270924-4100-P",
+        "ETH-270625-1600-C",
+        "BTC-270326-88000-C",
+        "DOGE-270101-0.051-P",
+        "BNB-270101-485-C",
+        "XAG-270101-45-C",
+        "ETH-270625-3600-C",
+        "BNB-270101-420-P",
+        "BTC-261229-47250-C",
+        "BTC-271231-90000-C",
+        "BNB-270108-460-C",
+        "BTC-270924-68000-P",
+        "BTC-270108-53000-P",
+        "XAG-261228-44-P",
+        "BTC-270625-96000-C"
+      ]
+    },
+    {
+      "name": "coin",
+      "total": 30,
+      "requestedPrices": 30,
+      "prices": 30,
+      "requestedBars": 30,
+      "bars": 30,
+      "delivery": 10,
+      "random": 20,
+      "symbols": [
+        "BTCUSD_PERP",
+        "LINKUSD_PERP",
+        "DOTUSD_PERP",
+        "ETHUSD_PERP",
+        "ETCUSD_PERP",
+        "DOGEUSD_PERP",
+        "SUIUSD_PERP",
+        "TRXUSD_PERP",
+        "XRPUSD_PERP",
+        "SOLUSD_PERP",
+        "FILUSD_PERP",
+        "BNBUSD_PERP",
+        "AAVEUSD_PERP",
+        "XLMUSD_PERP",
+        "AVAXUSD_PERP",
+        "ADAUSD_PERP",
+        "NEARUSD_PERP",
+        "BCHUSD_PERP",
+        "UNIUSD_PERP",
+        "LTCUSD_PERP",
+        "BTCUSD_270625",
+        "ETHUSD_270326",
+        "XRPUSD_270625",
+        "SOLUSD_270625",
+        "BNBUSD_270326",
+        "BNBUSD_270625",
+        "SOLUSD_270326",
+        "ETHUSD_270625",
+        "BTCUSD_270326",
+        "XRPUSD_270326"
+      ]
+    },
+    {
+      "name": "alpha",
+      "total": 624,
+      "requestedPrices": 20,
+      "prices": 20,
+      "requestedBars": 20,
+      "bars": 20,
+      "delivery": 0,
+      "random": 20,
+      "symbols": [
+        "ALPHA_337USDT",
+        "ALPHA_836USDT",
+        "ALPHA_1107U",
+        "ALPHA_425USDT",
+        "ALPHA_620USDT",
+        "ALPHA_110USDC",
+        "ALPHA_301USDT",
+        "ALPHA_313USDT",
+        "ALPHA_233USDT",
+        "ALPHA_299USDC",
+        "ALPHA_1189USDC",
+        "ALPHA_8USDC",
+        "ALPHA_272USDT",
+        "ALPHA_406USDT",
+        "ALPHA_503USDT",
+        "ALPHA_1120U",
+        "ALPHA_740USDC",
+        "ALPHA_450USDC",
+        "ALPHA_1086USDT",
+        "ALPHA_506U"
+      ]
+    },
+    {
+      "name": "usdm",
+      "total": 838,
+      "requestedPrices": 838,
+      "prices": 838,
+      "requestedBars": 379,
+      "bars": 379,
+      "delivery": 4,
+      "random": 100,
+      "symbols": [
+        "BTCDOMUSDT",
+        "ALLUSDT",
+        "XAUUSDT",
+        "XAGUSDT",
+        "TSLAUSDT",
+        "XPTUSDT",
+        "XPDUSDT",
+        "INTCUSDT",
+        "HOODUSDT",
+        "MSTRUSDT",
+        "AMZNUSDT",
+        "CRCLUSDT",
+        "COINUSDT",
+        "PLTRUSDT",
+        "COPPERUSDT",
+        "EWYUSDT",
+        "EWJUSDT",
+        "PAYPUSDT",
+        "METAUSDT",
+        "NVDAUSDT",
+        "GOOGLUSDT",
+        "CLUSDT",
+        "BZUSDT",
+        "NATGASUSDT",
+        "QQQUSDT",
+        "SPYUSDT",
+        "AAPLUSDT",
+        "TSMUSDT",
+        "MUUSDT",
+        "SNDKUSDT",
+        "MSFTUSDT",
+        "AVGOUSDT",
+        "BABAUSDT",
+        "AMDUSDT",
+        "QCOMUSDT",
+        "USARUSDT",
+        "LITEUSDT",
+        "ORCLUSDT",
+        "DISUSDT",
+        "UBERUSDT",
+        "CSCOUSDT",
+        "HDUSDT",
+        "SOXLUSDT",
+        "MRVLUSDT",
+        "CRWVUSDT",
+        "WMTUSDT",
+        "JPMUSDT",
+        "VUSDT",
+        "BRKBUSDT",
+        "FLNCUSDT",
+        "DRAMUSDT",
+        "RKLBUSDT",
+        "CBRSUSDT",
+        "SPCXUSDT",
+        "OPENAIUSDT",
+        "NBISUSDT",
+        "WDCUSDT",
+        "ARMUSDT",
+        "BEUSDT",
+        "COHRUSDT",
+        "QNTXUSDT",
+        "LLYUSDT",
+        "NVOUSDT",
+        "BBXUSDT",
+        "NOKUSDT",
+        "EWTUSDT",
+        "ASTSUSDT",
+        "SKHYNIXUSDT",
+        "SAMSUNGUSDT",
+        "HYUNDAIUSDT",
+        "DELLUSDT",
+        "IBMUSDT",
+        "NOWUSDT",
+        "CRMUSDT",
+        "IRENUSDT",
+        "ONDSUSDT",
+        "BXUSDT",
+        "HPEUSDT",
+        "AMATUSDT",
+        "CRWDUSDT",
+        "CRDOUSDT",
+        "AAOIUSDT",
+        "IWMUSDT",
+        "AXTIUSDT",
+        "NFLXUSDT",
+        "COSTUSDT",
+        "URNMUSDT",
+        "HIMSUSDT",
+        "EBAYUSDT",
+        "ZMUSDT",
+        "DKNGUSDT",
+        "RIVNUSDT",
+        "GMEUSDT",
+        "XLEUSDT",
+        "EWZUSDT",
+        "BMNRUSDT",
+        "UVXYUSDT",
+        "ADBEUSDT",
+        "GLWUSDT",
+        "STXXUSDT",
+        "ASMLUSDT",
+        "LRCXUSDT",
+        "KLACUSDT",
+        "ALABUSDT",
+        "SMCIUSDT",
+        "CIENUSDT",
+        "KORUUSDT",
+        "SONYUSDT",
+        "MVLLUSDT",
+        "TQQQUSDT",
+        "SQQQUSDT",
+        "STRCUSDT",
+        "CATUSDT",
+        "TXNUSDT",
+        "FLEXUSDT",
+        "TERUSDT",
+        "TTWOUSDT",
+        "KSTRUSDT",
+        "BSPUSDT",
+        "BOTUSDT",
+        "WENUSDT",
+        "INTWUSDT",
+        "SNXXUSDT",
+        "XBIUSDT",
+        "BNCUSDT",
+        "FWDIUSDT",
+        "GEVUSDT",
+        "VRTUSDT",
+        "SNOWUSDT",
+        "APPUSDT",
+        "SKHYUSDT",
+        "MUUUSDT",
+        "SOXSUSDT",
+        "TZAUSDT",
+        "MINIMAXUSDT",
+        "ZHIPUUSDT",
+        "HK0700USDT",
+        "HK1810USDT",
+        "TENCENTUSDT",
+        "SPCXUSD1",
+        "SHAZUSDT",
+        "SOFIUSDT",
+        "PANWUSDT",
+        "PENGUSDT",
+        "POPMARTUSDT",
+        "TMFUSDT",
+        "TBTUSDT",
+        "BITOUSDT",
+        "PYPLUSDT",
+        "GSUSDT",
+        "SMHUSDT",
+        "GIGADEVUSDT",
+        "KOUSDT",
+        "RDDTUSDT",
+        "KUAISHOUUSDT",
+        "MEITUANUSDT",
+        "CSOPSKHYNIX2LUSDT",
+        "CSOPSAMSUNG2LUSDT",
+        "ZHONGJIUSDT",
+        "SAMSUNGEMUSDT",
+        "HANMIUSDT",
+        "LGELECTRONICSUSDT",
+        "NAVERUSDT",
+        "KODEX200USDT",
+        "GDXUSDT",
+        "NETUSDT",
+        "VSTUSDT",
+        "SHOPUSDT",
+        "LYTEUSDT",
+        "CXMTUSDT",
+        "UNITREEUSDT",
+        "SKUUUSDT",
+        "SKDDUSDT",
+        "RAMUSDT",
+        "DJTUSDT",
+        "MRNAUSDT",
+        "TEMUSDT",
+        "MRKUSDT",
+        "IONQUSDT",
+        "MARAUSDT",
+        "PDDUSDT",
+        "HK0625USDT",
+        "NVDLUSDT",
+        "TSLLUSDT",
+        "DDOGUSDT",
+        "TEAMUSDT",
+        "MDBUSDT",
+        "ZSUSDT",
+        "GTLBUSDT",
+        "GPROUSDT",
+        "BYDUSDT",
+        "HK0992USDT",
+        "PATHUSDT",
+        "AMCUSDT",
+        "CYPHUSDT",
+        "ANETUSDT",
+        "HUTUSDT",
+        "APLDUSDT",
+        "AGPUUSDT",
+        "USDBRLUSDT",
+        "MOONSHOTUSDT",
+        "OURAUSDT",
+        "OKLOUSDT",
+        "TWSTUSDT",
+        "CVNAUSDT",
+        "RUMUSDT",
+        "XOMUSDT",
+        "CRMLUSDT",
+        "BWETUSDT",
+        "ACNUSDT",
+        "MPUSDT",
+        "SECZUSDT",
+        "UNHUSDT",
+        "NKEUSDT",
+        "USDEXUSDT",
+        "VKTXUSDT",
+        "MCDUSDT",
+        "AKAMUSDT",
+        "ZCSHUSDT",
+        "MSTUUSDT",
+        "SNPSUSDT",
+        "RDWUSDT",
+        "CEGUSDT",
+        "BACUSDT",
+        "IBKRUSDT",
+        "MDTUSDT",
+        "EIDOUSDT",
+        "EQTUSDT",
+        "STMUSDT",
+        "ABBVUSDT",
+        "EWZSUSDT",
+        "SMRUSDT",
+        "OXYUSDT",
+        "AMGNUSDT",
+        "PFEUSDT",
+        "MELIUSDT",
+        "NUUSDT",
+        "FRHCUSDT",
+        "ANTUSDT",
+        "SOXXUSDT",
+        "IGVUSDT",
+        "ARTYUSDT",
+        "IBITUSDT",
+        "CCJUSDT",
+        "ETNUSDT",
+        "JNJUSDT",
+        "AMDLUSDT",
+        "NIOUSDT",
+        "XIAOMIUSDT",
+        "HK1888USDT",
+        "MEDIATEKUSDT",
+        "FOXCONNUSDT",
+        "ASEUSDT",
+        "DAMDUSDT",
+        "NVDUSDT",
+        "ANDDUSDT",
+        "ANUUUSDT",
+        "EURUSDUSDC",
+        "GBPUSDUSDC",
+        "USDJPYUSDC",
+        "TSMCUSDT",
+        "JDUSDT",
+        "RBLXUSDT",
+        "FTNTUSDT",
+        "IVVUSDT",
+        "XAGUSDC",
+        "XAUUSDC",
+        "SOXLUSDC",
+        "SNDKUSDC",
+        "INTCUSDC",
+        "MUUSDC",
+        "NVDAUSDC",
+        "SKHYUSDC",
+        "SPCXUSDC",
+        "KORUUSDC",
+        "MAGMAUSDT",
+        "AVAUSDT",
+        "POLYXUSDT",
+        "WIFUSDT",
+        "DOGSUSDT",
+        "ANKRUSDT",
+        "QNTUSDT",
+        "LTCUSDC",
+        "ARPAUSDT",
+        "ORDIUSDC",
+        "BBUSDT",
+        "BNTUSDT",
+        "VETUSDT",
+        "CCUSDT",
+        "GIGGLEUSDT",
+        "哈基米USDT",
+        "DRIFTUSDT",
+        "JOEUSDT",
+        "LINKUSDT",
+        "OPUSDT",
+        "LAUSDT",
+        "ETHFIUSDT",
+        "SXTUSDT",
+        "PUMPUSDT",
+        "SOONUSDT",
+        "HUMAUSDT",
+        "MUBARAKUSDT",
+        "ZROUSDT",
+        "TUSDT",
+        "IMXUSDT",
+        "HANAUSDT",
+        "YGGUSDT",
+        "BERAUSDT",
+        "WETUSDT",
+        "REDUSDT",
+        "LABUSDT",
+        "DEEPUSDT",
+        "AWEUSDT",
+        "SOLVUSDT",
+        "PIPPINUSDT",
+        "XNYUSDT",
+        "OPENUSDT",
+        "REZUSDT",
+        "ETCUSDT",
+        "BELUSDT",
+        "CFGUSDT",
+        "YFIUSDT",
+        "GRASSUSDT",
+        "MANAUSDT",
+        "ZBTUSDT",
+        "GRTUSDT",
+        "AIOUSDT",
+        "LINEAUSDT",
+        "ACUUSDT",
+        "REUSDT",
+        "ETHBTC",
+        "BABYUSDT",
+        "ACTUSDT",
+        "BTCU",
+        "KMNOUSDT",
+        "RUNEUSDT",
+        "STEEMUSDT",
+        "SCRUSDT",
+        "龙虾USDT",
+        "HOMEUSDT",
+        "ADAUSDT",
+        "WLDUSDC",
+        "MEUSDT",
+        "GLMUSDT",
+        "CAKEUSDT",
+        "HIVEUSDT",
+        "BANUSDT",
+        "TIAUSDC",
+        "RESOLVUSDT",
+        "AAVEUSDT",
+        "AXLUSDT",
+        "LDOUSDT",
+        "TRXUSDT",
+        "EDENUSDT",
+        "SSVUSDT",
+        "CTRUSDT",
+        "PLUMEUSDT",
+        "LQTYUSDT",
+        "BILLUSDT",
+        "SIGNUSDT",
+        "PENGUUSDT",
+        "BTCUSD1",
+        "SUSHIUSDT",
+        "WCTUSDT",
+        "MEMEUSDT",
+        "AAVEUSDC",
+        "PUNDIXUSDT",
+        "BNBUSDT",
+        "ALCHUSDT",
+        "BIGTIMEUSDT",
+        "OPGUSDT",
+        "ALGOUSDT",
+        "TREEUSDT",
+        "INXUSDT",
+        "DOSUSDT",
+        "ETHUSDT_270625",
+        "BTCUSDT_270326",
+        "BTCUSDT_270625",
+        "ETHUSDT_270326"
+      ]
+    }
+  ],
+  "usage": {
+    "usage": [
+      {
+        "venue": "usdm",
+        "used": 769,
+        "stopped": false,
+        "until": 0
+      },
+      {
+        "venue": "spot",
+        "used": 40,
+        "stopped": false,
+        "until": 0
+      },
+      {
+        "venue": "coin",
+        "used": 71,
+        "stopped": false,
+        "until": 0
+      },
+      {
+        "venue": "options",
+        "used": 10,
+        "stopped": false,
+        "until": 0
+      },
+      {
+        "venue": "alpha",
+        "used": 42,
+        "stopped": false,
+        "until": 0
+      }
+    ],
+    "stop": [
+      [
+        "data-api.binance.vision",
+        "连接失败 28"
+      ]
+    ],
+    "n": 457,
+    "p95": 4398
+  },
+  "spotOmitted": [
+    {
+      "symbol": "ETHBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADABTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QTUMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXBNB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VETUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXXRP",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZILUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZRXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BATUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOSTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CELRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DASHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THETAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATOMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATOMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TFUELUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALGOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DUSKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANKRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WINUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MTLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CVCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHZUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XTZUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RVNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HBARBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STXBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAVAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARPAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RLCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FTTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EURUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OGNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LSKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MBLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COTIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTZAR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLBNB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CTSIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HIVEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KNCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COMPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZENUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SNXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VTHOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DGBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DCRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YFIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JSTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SANDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NMRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RSRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WBTCBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUSHIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KSMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DIAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RUNEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UMAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BELUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNIBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CAKEBNB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XVSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAVEETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FILBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FILUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INJBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INJUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AUDIOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CTKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRAXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROSEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JUVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PSGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1INCHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CELOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RIFUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHZTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CKBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TWTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SFPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DODOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CAKEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADABRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EGLDEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALICEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RVNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TKOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PUNDIXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WINEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TLMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VETEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BARUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SLPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VETTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ICPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MASKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LPTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ICPEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XVGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PHAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DEXEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "C98USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLOWUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RAYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TLMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REQUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WAXPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GNOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARPATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XECUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYDXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ILVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YGGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FIDAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AGLDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RADUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RAREUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAZIOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAZIOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AUCTIONUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CITYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SANDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PORTOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PORTOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POWRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SLPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SANTOSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SANTOSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BELTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENJTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BICOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLUXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALICETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GALATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MINATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XTZTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CVXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEOPLEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPELLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JOEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATOMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IMXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ICPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROSETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "API3USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XNOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WOOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPELLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALPINETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALPINEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INJTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "API3TRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GMTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATOMEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UMATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEAREUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TWTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JASMYTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FILTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZILTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GMTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STEEMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AUDIOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEXOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEXOBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LDOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALGOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANKRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GMXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLYXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OSMOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MAGICUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RPLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SYNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SSVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LQTYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GASUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GLMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QKCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MAGICTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTARS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WBTCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EDUUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EDUTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLOKIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WBETHETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLOKITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CITYTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RADTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCARS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MAVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENDLEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MAVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBETH",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XVGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARKMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARKMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WBETHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COMPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XECTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDBTC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FDUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OGNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BARTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JUVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PSGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SEITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SEIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CYBERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CYBERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LPTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IQUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FDUSDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FILFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRAXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TIATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEMETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORDIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORDITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BEAMXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BEAMXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CAKETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BLURUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BLURTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USTCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYDXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUPERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JTOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JTOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000SATSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000SATSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INJFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FIDATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BONKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BONKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RARETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INJUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORDIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETCFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TIAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BLURUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JUPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JUPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SEIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PYTHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PYTHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RONINUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RONINTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JUPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PIXELTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FILUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HBARTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENDLETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CKBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COTITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LDOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PORTALTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PIXELUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THETATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WIFTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METISUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METISTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SNXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AEVOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AEVOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EURUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BOMETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BOMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHFIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHFITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAVETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BONKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLOKIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RAYTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENAFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MASKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENDLEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BOMEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JTOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WIFUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TNSRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TNSRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAGATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTMXN",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CKBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHFIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YGGUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RUNEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAGAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLYXTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GALAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ICPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHIBJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REZUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REZTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EGLDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RSRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEOPLETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARKMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRVUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEOPLEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REZUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCMXN",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LDOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTCOP",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LISTAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LISTATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZROUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZROFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZROTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZROUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000SATSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHARS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANANATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDERUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDEREUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDERBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EUREURI",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EURIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RAREUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAVEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLBNB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEIROUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1MBABYDOGEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CATIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CATITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1MBABYDOGETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEIROTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HMSTRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HMSTRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EIGENFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EIGENTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNSOLSOL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SCRUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TURBOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNSOLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUMIAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SCRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAIAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COWUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CETUSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COWTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CETUSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEIROUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USUALUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CATIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUMIATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FDUSDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HBARUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RAYUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EIGENUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEMEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1MBABYDOGEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CETUSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COWUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYDXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HMSTRUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TURBOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAIAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SANDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHZUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PYTHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RSRUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XTZUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORCAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORCATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TLMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VANATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000CATUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000CATTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENGUTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USUALTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000CATUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENGUUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BIOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BIOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BIOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PHATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUSHITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PHAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USUALUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIXBTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CGPTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CGPTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COOKIEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTXJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SEIJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIXBTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANIMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANIMEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANIMETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BERAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BERAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BERATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000CHEEMSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1000CHEEMSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TSTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TSTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAYERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAYERUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAYERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QTUMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CAKEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAITOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KAITOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHMXN",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLMXN",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TSTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHELLUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHELLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GPSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GPSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GPSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EGLDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OSMOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EURIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SYNUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BMTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BMTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BMTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FORMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FORMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FORMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IOTAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NILUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NILUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NILTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BEAMXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PARTITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PARTIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MUBARAKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MUBARAKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TUTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BROCCOLI714USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TUTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANANAS31USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANANAS31USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BROCCOLI714USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GUNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GUNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "THETAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "API3USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AUCTIONTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANANAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GUNUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VETUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZENUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BABYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BABYUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BABYTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONDOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VIRTUALUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VIRTUALUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KERNELTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KERNELUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KERNELUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WCTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WCTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WCTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONDOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GMTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPERUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INITUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INITUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INITTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SIGNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SIGNUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SIGNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VIRTUALTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SYRUPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SYRUPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KMNOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KMNOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SXTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SXTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SYRUPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NXPCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NXPCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NXPCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AWEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HAEDALUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HAEDALUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HAEDALTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USD1USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HUMAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HUMATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOPHUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOPHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOPHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MUBARAKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RESOLVUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RESOLVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOMEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOMETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLUXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEWTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEWTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEWTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAHARAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAHARATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LPTJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COMPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ERAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ERAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ERAFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ERATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROSEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CVXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LISTAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TREEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TREEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TREETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TOWNSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TOWNSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TOWNSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PROVEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PROVEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PROVETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCBRL",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BFUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PLUMEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PLUMEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PLUMETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SSVUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UMAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOLOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOLOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MITOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MITOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MITOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BFUSDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOMIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOMIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOMITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFIEUR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPENUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPENUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPENTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINEAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINEAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINEATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOLOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOLOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOLOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PUMPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PUMPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVNTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVNTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKCUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKCTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKYTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKYUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKYUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BARDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BARDUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BARDTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "0GUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "0GUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "0GTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IMXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NMRTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TWTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HEMITRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HEMIUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HEMIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XPLUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XPLUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XPLTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MIRAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MIRATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FFUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FFUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FFFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FFTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SNXUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EDENUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EDENTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "2ZUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "2ZUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "2ZTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MORPHOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MORPHOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MORPHOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WALUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WALUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WALTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EULUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EULUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EULTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENSOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YBUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YBUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "YBTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZBTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZBTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZBTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TURTLEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TURTLETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGGLEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGGLETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KITEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KITEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KITETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MMTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MMTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MMTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DASHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAPIENUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAPIENTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MINAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XVGUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALLOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALLOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLVUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USD1USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFIUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANKUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BANKTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "1INCHUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COTIUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DODOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTAIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SCRIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HBARIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ATTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGSIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLOKIIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POLIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RENDERIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VIRTUALIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WIFIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZILIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ONDOIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TKOIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DYMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DASHTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KGSTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LUNCUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNIUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BREVUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BREVTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "币安人生USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "币安人生USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZKPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCMXN",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FOGOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FOGOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FOGOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPRLUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RLUSDU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SENTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SENTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SENTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KGSTU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USD1U",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZAMAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SUIU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ESPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ESPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ESPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADAU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DOGEU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PEPEU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTRAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTRAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MANTRATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROBOUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROBOUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ROBOTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LINKU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LTCU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PAXGU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZECU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVAXU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPNUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPNU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPNUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BCHU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NEARUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRXU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NIGHTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NIGHTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NIGHTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFGUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CFGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAVEU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TAOU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UNIU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLFIU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KATUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KATUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KATTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAUTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAUTU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAUTTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APTU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENAU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FETU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NIGHTU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WLDU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRUMPUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCUSDS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHUSDS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "币安人生U",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "币安人生USD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENJU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORDIU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGGLEU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHIPUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHIPUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHIPTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVNTU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BIOU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHIPU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CHIPUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KATU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USD1TRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XAUTUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEGAUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEGAUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEGATRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTKZT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEGAU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIGENSYNUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIGENSYNUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AIGENSYNTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GENIUSUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GENIUSUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GENIUSTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPGUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPGUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "OPGTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTAED",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRCLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TSLABUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XLMU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMDBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EWYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INTCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MSTRBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGGLEJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEMEJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TRBJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "REUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XPLU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XPLUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LITEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "METABUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MSFTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PLTRBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QQQBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMFDUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMIDR",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GRAMUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CBRSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COINBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DRAMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GLWBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GOOGLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NBISBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QCOMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SPYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WDCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKHYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAOIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AVGOBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BABABUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HOODBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IBMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MRVLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NOKBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TSMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RKLBBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AEROUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AEROUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AEROTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AXTIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRWVBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "INTWBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KORUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MUUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MVLLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ORCLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "QNTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TQQQBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AAPLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMATBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMZNBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DELLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FLNCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PYPLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SMHBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOXSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UUSD",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASMLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BMNRBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COHRBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRDOBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IRENBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NFLXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SMCIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USARBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ALABBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GMEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "DJTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCARS",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ACEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PUMPU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRWDBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MRNABUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SQQQBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "STXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MARSCOINTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MARSCOINUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ASTERTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PLUMETHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CRMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HIMSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "牛来USDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "牛来USDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GPROBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RDDTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BNBTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ETHTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOLTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XRPTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ENAUSD1",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARBU",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AGPUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "AMCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "CYPHBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPEUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPETRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ADBEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FWDIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "HPEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PDDBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SHAZBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "WENBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDEBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SECZBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "LLYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "JPMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BBBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MDBBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PENGBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "UVXYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BTCTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDTTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BOTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KSTRBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TMFBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "VSTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BRKBBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "APPBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BSPBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GEVBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKDDBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SKUUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDCTHB",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EWJBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EWTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EWZBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "EWZSBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IWMBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MELIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ARTYBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "FRHCBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IBITBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "IGVBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SOXXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TTWOBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "TENCENTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MINIMAXBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZHIPUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MONUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MONTRY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MONUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "XIAOMIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "ZHONGJIBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "COSTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "PREDICTUSDC",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "SAPIENJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "USDSJPY",
+      "candidate": false,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "BYDBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "GIGADEVBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "POPMARTBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "KUAISHOUBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "MEITUANBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    },
+    {
+      "symbol": "NVDLBUSDT",
+      "candidate": true,
+      "reason": "品种表超时，遵守停域规则，未核对"
+    }
+  ],
+  "tradfiNotSampled": []
+}
