@@ -1,0 +1,672 @@
+{
+ "官网_01-768": {
+  "fragments": 239,
+  "collisions": [
+   [
+    "p.s0@22,6135",
+    "p.big@18,6146",
+    112.95,
+    13
+   ],
+   [
+    "p.big@18,6146",
+    "p.s2@22,6317",
+    208,
+    3
+   ]
+  ]
+ },
+ "官网_02-768": {
+  "fragments": 74,
+  "collisions": []
+ },
+ "官网_03-768": {
+  "fragments": 49,
+  "collisions": []
+ },
+ "官网_04-768": {
+  "fragments": 26,
+  "collisions": [
+   [
+    "p.m.l2@566,766",
+    "span.@572,820",
+    59,
+    7.4
+   ],
+   [
+    "p.m.l2@74,819",
+    "span.@261,834",
+    7.93,
+    28.83
+   ],
+   [
+    "p.m.l2@74,819",
+    "span.@80,875",
+    62.32,
+    8.1
+   ]
+  ]
+ },
+ "官网_05-768": {
+  "fragments": 33,
+  "collisions": []
+ },
+ "官网_06-768": {
+  "fragments": 54,
+  "collisions": []
+ },
+ "官网_07-768": {
+  "fragments": 44,
+  "collisions": []
+ },
+ "官网_08-768": {
+  "fragments": 66,
+  "collisions": []
+ },
+ "官网_09-768": {
+  "fragments": 76,
+  "collisions": []
+ },
+ "官网_10-768": {
+  "fragments": 75,
+  "collisions": [
+   [
+    "span.@78,834",
+    "span.@78,854",
+    64,
+    4
+   ]
+  ]
+ },
+ "官网_11-768": {
+  "fragments": 66,
+  "collisions": []
+ },
+ "官网_12-768": {
+  "fragments": 24,
+  "collisions": []
+ },
+ "官网_13-768": {
+  "fragments": 15,
+  "collisions": []
+ },
+ "官网_14-768": {
+  "fragments": 18,
+  "collisions": []
+ },
+ "官网_15-768": {
+  "fragments": 15,
+  "collisions": []
+ },
+ "官网_16-768": {
+  "fragments": 14,
+  "collisions": []
+ },
+ "官网_17-768": {
+  "fragments": 14,
+  "collisions": []
+ },
+ "后台_01-768": {
+  "fragments": 31,
+  "collisions": [
+   [
+    "span.sub@22,188",
+    "b.@22,209",
+    23.2,
+    3
+   ],
+   [
+    "span.sub@407,188",
+    "b.@407,209",
+    23.2,
+    3
+   ],
+   [
+    "span.sub@22,282",
+    "b.@22,303",
+    23.2,
+    3
+   ],
+   [
+    "span.sub@407,282",
+    "b.@407,303",
+    23.2,
+    3
+   ]
+  ]
+ },
+ "后台_02-768": {
+  "fragments": 35,
+  "collisions": []
+ },
+ "后台_03-768": {
+  "fragments": 37,
+  "collisions": []
+ },
+ "后台_04-768": {
+  "fragments": 29,
+  "collisions": []
+ },
+ "后台_05-768": {
+  "fragments": 18,
+  "collisions": []
+ },
+ "后台_06-768": {
+  "fragments": 7,
+  "collisions": []
+ },
+ "后台_07-768": {
+  "fragments": 9,
+  "collisions": []
+ },
+ "后台_08-768": {
+  "fragments": 4,
+  "collisions": []
+ },
+ "官网_01-1920": {
+  "fragments": 268,
+  "collisions": []
+ },
+ "官网_02-1920": {
+  "fragments": 79,
+  "collisions": []
+ },
+ "官网_03-1920": {
+  "fragments": 56,
+  "collisions": []
+ },
+ "官网_04-1920": {
+  "fragments": 32,
+  "collisions": [
+   [
+    "p.m.l2@1223,379",
+    "span.@1233,474",
+    102.52,
+    13.67
+   ],
+   [
+    "p.m.l2@980,536",
+    "span.@1316,562",
+    14.9,
+    52.7
+   ],
+   [
+    "p.m.l2@980,536",
+    "span.@990,636",
+    112.44,
+    15.98
+   ]
+  ]
+ },
+ "官网_05-1920": {
+  "fragments": 38,
+  "collisions": []
+ },
+ "官网_06-1920": {
+  "fragments": 59,
+  "collisions": []
+ },
+ "官网_07-1920": {
+  "fragments": 49,
+  "collisions": []
+ },
+ "官网_08-1920": {
+  "fragments": 77,
+  "collisions": []
+ },
+ "官网_09-1920": {
+  "fragments": 86,
+  "collisions": []
+ },
+ "官网_10-1920": {
+  "fragments": 86,
+  "collisions": [
+   [
+    "span.@1111,451",
+    "span.@1111,471",
+    64,
+    4
+   ]
+  ]
+ },
+ "官网_11-1920": {
+  "fragments": 76,
+  "collisions": []
+ },
+ "官网_12-1920": {
+  "fragments": 29,
+  "collisions": []
+ },
+ "官网_13-1920": {
+  "fragments": 20,
+  "collisions": []
+ },
+ "官网_14-1920": {
+  "fragments": 18,
+  "collisions": []
+ },
+ "官网_15-1920": {
+  "fragments": 20,
+  "collisions": []
+ },
+ "官网_16-1920": {
+  "fragments": 19,
+  "collisions": []
+ },
+ "官网_17-1920": {
+  "fragments": 19,
+  "collisions": []
+ },
+ "后台_01-1920": {
+  "fragments": 32,
+  "collisions": [
+   [
+    "span.sub@280,146",
+    "b.@280,164",
+    34.81,
+    6
+   ],
+   [
+    "span.sub@700,146",
+    "b.@700,164",
+    34.81,
+    6
+   ],
+   [
+    "span.sub@1097,146",
+    "b.@1097,164",
+    34.81,
+    6
+   ],
+   [
+    "span.sub@1494,146",
+    "b.@1494,164",
+    34.81,
+    6
+   ]
+  ]
+ },
+ "后台_02-1920": {
+  "fragments": 38,
+  "collisions": []
+ },
+ "后台_03-1920": {
+  "fragments": 38,
+  "collisions": []
+ },
+ "后台_04-1920": {
+  "fragments": 31,
+  "collisions": []
+ },
+ "后台_05-1920": {
+  "fragments": 19,
+  "collisions": []
+ },
+ "后台_06-1920": {
+  "fragments": 8,
+  "collisions": []
+ },
+ "后台_07-1920": {
+  "fragments": 10,
+  "collisions": []
+ },
+ "后台_08-1920": {
+  "fragments": 5,
+  "collisions": []
+ },
+ "客户端_01-768": {
+  "fragments": 7,
+  "collisions": []
+ },
+ "客户端_02-768": {
+  "fragments": 34,
+  "collisions": []
+ },
+ "客户端_03-768": {
+  "fragments": 30,
+  "collisions": []
+ },
+ "客户端_04-768": {
+  "fragments": 49,
+  "collisions": []
+ },
+ "客户端_05-768": {
+  "fragments": 57,
+  "collisions": []
+ },
+ "客户端_06-768": {
+  "fragments": 47,
+  "collisions": []
+ },
+ "客户端_07-768": {
+  "fragments": 49,
+  "collisions": []
+ },
+ "客户端_08-768": {
+  "fragments": 22,
+  "collisions": []
+ },
+ "客户端_09-768": {
+  "fragments": 62,
+  "collisions": []
+ },
+ "客户端_10-768": {
+  "fragments": 41,
+  "collisions": []
+ },
+ "客户端_11-768": {
+  "fragments": 52,
+  "collisions": [
+   [
+    "p.@112,156",
+    "strong.@112,171",
+    52,
+    4.5
+   ],
+   [
+    "strong.@112,171",
+    "p.@112,224",
+    6.67,
+    5
+   ],
+   [
+    "strong.@112,171",
+    "p.@121,224",
+    60.02,
+    5
+   ],
+   [
+    "strong.@112,171",
+    "p.@184,224",
+    6.67,
+    5
+   ],
+   [
+    "strong.@112,171",
+    "p.@193,224",
+    69.73,
+    5
+   ]
+  ]
+ },
+ "客户端_12-768": {
+  "fragments": 44,
+  "collisions": []
+ },
+ "客户端_13-768": {
+  "fragments": 57,
+  "collisions": [
+   [
+    "li.@430,266",
+    "th.@394,279",
+    48,
+    4
+   ],
+   [
+    "label.@166,458",
+    "strong.@174,471",
+    30.73,
+    4
+   ]
+  ]
+ },
+ "客户端_14-768": {
+  "fragments": 34,
+  "collisions": []
+ },
+ "客户端_15-768": {
+  "fragments": 38,
+  "collisions": []
+ },
+ "客户端_16-768": {
+  "fragments": 40,
+  "collisions": []
+ },
+ "客户端_17-768": {
+  "fragments": 17,
+  "collisions": []
+ },
+ "客户端_18-768": {
+  "fragments": 10,
+  "collisions": []
+ },
+ "客户端_19-768": {
+  "fragments": 15,
+  "collisions": []
+ },
+ "客户端_24-768": {
+  "fragments": 16,
+  "collisions": []
+ },
+ "客户端_20-768": {
+  "fragments": 23,
+  "collisions": [
+   [
+    "h2.@336,150",
+    "h1.h3@52,167",
+    48.05,
+    9
+   ],
+   [
+    "button.@24,161",
+    "h1.h3@52,167",
+    7.5,
+    11
+   ],
+   [
+    "h1.h3@52,167",
+    "p.@300,189",
+    84.05,
+    19
+   ],
+   [
+    "h1.h3@52,167",
+    "button.@30,218",
+    1.5,
+    5
+   ],
+   [
+    "span.pre@52,309",
+    "button.@30,332",
+    1.5,
+    2.25
+   ],
+   [
+    "p.xs.sub@52,718",
+    "button.@30,725",
+    1.5,
+    10.13
+   ]
+  ]
+ },
+ "客户端_21-768": {
+  "fragments": 24,
+  "collisions": [
+   [
+    "h2.@336,150",
+    "h1.h3@52,167",
+    162,
+    9
+   ],
+   [
+    "button.@24,161",
+    "h1.h3@52,167",
+    7.5,
+    11
+   ],
+   [
+    "h1.h3@52,167",
+    "p.@300,189",
+    234,
+    19
+   ],
+   [
+    "h1.h3@52,167",
+    "button.@30,218",
+    1.5,
+    5
+   ],
+   [
+    "span.pre@52,309",
+    "button.@30,332",
+    1.5,
+    2.25
+   ],
+   [
+    "p.xs.sub@52,718",
+    "button.@30,725",
+    1.5,
+    10.13
+   ]
+  ]
+ },
+ "客户端_22-768": {
+  "fragments": 43,
+  "collisions": []
+ },
+ "客户端_23-768": {
+  "fragments": 43,
+  "collisions": []
+ },
+ "客户端_01-1920": {
+  "fragments": 7,
+  "collisions": []
+ },
+ "客户端_02-1920": {
+  "fragments": 53,
+  "collisions": []
+ },
+ "客户端_03-1920": {
+  "fragments": 55,
+  "collisions": []
+ },
+ "客户端_04-1920": {
+  "fragments": 74,
+  "collisions": []
+ },
+ "客户端_05-1920": {
+  "fragments": 67,
+  "collisions": []
+ },
+ "客户端_06-1920": {
+  "fragments": 60,
+  "collisions": []
+ },
+ "客户端_07-1920": {
+  "fragments": 74,
+  "collisions": []
+ },
+ "客户端_08-1920": {
+  "fragments": 22,
+  "collisions": []
+ },
+ "客户端_09-1920": {
+  "fragments": 61,
+  "collisions": []
+ },
+ "客户端_10-1920": {
+  "fragments": 41,
+  "collisions": []
+ },
+ "客户端_11-1920": {
+  "fragments": 86,
+  "collisions": [
+   [
+    "p.@327,156",
+    "strong.@327,171",
+    52,
+    4.5
+   ],
+   [
+    "strong.@327,171",
+    "p.@327,224",
+    6.67,
+    5
+   ],
+   [
+    "strong.@327,171",
+    "p.@336,224",
+    60.02,
+    5
+   ],
+   [
+    "strong.@327,171",
+    "p.@399,224",
+    6.67,
+    5
+   ],
+   [
+    "strong.@327,171",
+    "p.@408,224",
+    69.73,
+    5
+   ]
+  ]
+ },
+ "客户端_12-1920": {
+  "fragments": 48,
+  "collisions": []
+ },
+ "客户端_13-1920": {
+  "fragments": 61,
+  "collisions": [
+   [
+    "li.@874,266",
+    "th.@817,279",
+    47.25,
+    4
+   ]
+  ]
+ },
+ "客户端_14-1920": {
+  "fragments": 34,
+  "collisions": []
+ },
+ "客户端_15-1920": {
+  "fragments": 38,
+  "collisions": []
+ },
+ "客户端_16-1920": {
+  "fragments": 40,
+  "collisions": []
+ },
+ "客户端_17-1920": {
+  "fragments": 17,
+  "collisions": []
+ },
+ "客户端_18-1920": {
+  "fragments": 10,
+  "collisions": []
+ },
+ "客户端_19-1920": {
+  "fragments": 15,
+  "collisions": []
+ },
+ "客户端_24-1920": {
+  "fragments": 16,
+  "collisions": []
+ },
+ "客户端_20-1920": {
+  "fragments": 29,
+  "collisions": []
+ },
+ "客户端_21-1920": {
+  "fragments": 31,
+  "collisions": [
+   [
+    "h1.h3@532,225",
+    "button.tc-primary@961,233",
+    11.5,
+    19
+   ]
+  ]
+ },
+ "客户端_22-1920": {
+  "fragments": 42,
+  "collisions": []
+ },
+ "客户端_23-1920": {
+  "fragments": 42,
+  "collisions": []
+ }
+}
