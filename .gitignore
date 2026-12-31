@@ -4,6 +4,7 @@ node_modules/
 # 独立产品仓库：本地位置不变，大仓库不跟踪其内容
 deepseek-agent/
 claude-client/
+moneyagent-site/
 trading-core/
 
 # 环境配置、解释器缓存及本地运行文件
