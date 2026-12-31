@@ -1,0 +1,221 @@
+{
+  "result": [
+    {
+      "n": 6,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 8,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 9,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 20,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 13,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 15,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 16,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "资产",
+      "measured": []
+    },
+    {
+      "n": 18,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "记录",
+      "measured": []
+    },
+    {
+      "n": 6,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 8,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 9,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 20,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 13,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 15,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 16,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "资产",
+      "measured": []
+    },
+    {
+      "n": 18,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "记录",
+      "measured": []
+    },
+    {
+      "n": 6,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 8,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 9,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 20,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    },
+    {
+      "n": 13,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 15,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 16,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "资产",
+      "measured": []
+    },
+    {
+      "n": 18,
+      "width": 900,
+      "over": [],
+      "w": 900,
+      "bad": false,
+      "title": "记录",
+      "measured": []
+    }
+  ],
+  "fail": []
+}

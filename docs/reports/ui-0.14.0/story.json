@@ -1,0 +1,59 @@
+{
+  "result": [
+    {
+      "n": 40,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "Agent",
+      "measured": []
+    },
+    {
+      "n": 41,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 42,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 43,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "Agent",
+      "measured": []
+    },
+    {
+      "n": 44,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "Agent",
+      "measured": []
+    },
+    {
+      "n": 45,
+      "width": 1160,
+      "over": [],
+      "w": 1160,
+      "bad": false,
+      "title": "策略",
+      "measured": []
+    }
+  ],
+  "fail": []
+}

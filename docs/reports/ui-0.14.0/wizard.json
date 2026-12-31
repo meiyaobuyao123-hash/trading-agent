@@ -1,0 +1,86 @@
+{
+  "result": [
+    {
+      "n": 30,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 31,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 32,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 33,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 34,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 35,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 36,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 37,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    },
+    {
+      "n": 38,
+      "width": 1440,
+      "over": [],
+      "w": 1440,
+      "bad": false,
+      "title": "连接",
+      "measured": []
+    }
+  ],
+  "fail": []
+}
