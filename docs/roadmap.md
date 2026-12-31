@@ -271,3 +271,7 @@ HL仅主地址只读观察；币安测试允许保存并显著提示权限未知
 - [0.14.0 追加核对](reports/MoneyAgent0.14.0验收报告_V1.0_20261231.md)已更新。锁定来源、合成授权恢复、窄屏提示和个人候选包复核完成。正式版跨版本启动、实盘端到端保护仍待验证。保留本机 0.4.1，不合并主线。
 
 - [MoneyAgent 官网预览](https://www.ai100trading.cn/moneyagent/)已上线。146 个公开文件和本机一致，原站首页与隐私页不变，收款关闭。发布和回退记录见官网仓库 `docs/reports/官网预览同步_0.14.0.md`。
+
+### 2026-12-31 仓库公开与审查入口
+
+经项目所有者确认，四个 GitHub 仓库已公开。未登录访问已核对四个开发分支与本地提交一致。审查 0.14.0 时请使用[总仓库](https://github.com/meiyaobuyao123-hash/trading-agent/tree/codex/0.14.0)、[客户端](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek/tree/codex/0.14.0)、[共享核心](https://github.com/meiyaobuyao123-hash/trading-core/tree/codex/0.14.0)及[官网](https://github.com/meiyaobuyao123-hash/moneyagent-site/tree/codex/license-v2)的对应分支。本次未合并主线，未更改客户端安装和官网运行状态。
