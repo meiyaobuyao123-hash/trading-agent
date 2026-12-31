@@ -275,3 +275,7 @@ HL仅主地址只读观察；币安测试允许保存并显著提示权限未知
 ### 2026-12-31 仓库公开与审查入口
 
 经项目所有者确认，四个 GitHub 仓库已公开。未登录访问已核对四个开发分支与本地提交一致。审查 0.14.0 时请使用[总仓库](https://github.com/meiyaobuyao123-hash/trading-agent/tree/codex/0.14.0)、[客户端](https://github.com/meiyaobuyao123-hash/trading-agent-deepseek/tree/codex/0.14.0)、[共享核心](https://github.com/meiyaobuyao123-hash/trading-core/tree/codex/0.14.0)及[官网](https://github.com/meiyaobuyao123-hash/moneyagent-site/tree/codex/license-v2)的对应分支。本次未合并主线，未更改客户端安装和官网运行状态。
+
+## 2026-12-31 · 0.14.1
+
+完成[起点及安装盘点](reports/MoneyAgent0.14.1验收报告_V1.0_20261231.md)。先修授权、恢复、提醒与界面，七项全部通过后再替换 0.4.1。
